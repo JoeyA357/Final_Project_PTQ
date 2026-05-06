@@ -1,0 +1,370 @@
+{
+  "timestamp": "2026-04-11T17:34:47.122416",
+  "model": "facebook/opt-125m",
+  "device": "cuda",
+  "max_length": 2048,
+  "reproducibility": {
+    "calibration_seed": 42,
+    "random_block_seed": 42,
+    "calibration_source": "wikitext-2-raw-v1 train",
+    "calibration_samples": 128,
+    "calibration_seq_length": 2048,
+    "eval_protocol": "non-overlapping chunks, full context window"
+  },
+  "results": [
+    {
+      "label": "opt-125m_FP16",
+      "model": "facebook/opt-125m",
+      "bits_base": 16,
+      "group_size": 128,
+      "avg_bits": 16.19,
+      "skip_layers": [],
+      "ppl": {
+        "wikitext2": {
+          "perplexity": 27.65,
+          "nll": 3.3198
+        },
+        "ptb": {
+          "perplexity": 33.06,
+          "nll": 3.4983
+        },
+        "c4": {
+          "perplexity": 26.45,
+          "nll": 3.2751
+        }
+      },
+      "perplexity": 27.65,
+      "eval_time_seconds": 39.9,
+      "total_params": 123626496
+    },
+    {
+      "label": "opt-125m_RTN_W8_g128",
+      "model": "facebook/opt-125m",
+      "bits_base": 8,
+      "group_size": 128,
+      "avg_bits": 8.19,
+      "skip_layers": [],
+      "ppl": {
+        "wikitext2": {
+          "perplexity": 27.64,
+          "nll": 3.3192
+        },
+        "ptb": {
+          "perplexity": 33.02,
+          "nll": 3.4972
+        },
+        "c4": {
+          "perplexity": 26.46,
+          "nll": 3.2758
+        }
+      },
+      "perplexity": 27.64,
+      "eval_time_seconds": 35.7,
+      "total_params": 123626496
+    },
+    {
+      "label": "opt-125m_RTN_W4_g128",
+      "model": "facebook/opt-125m",
+      "bits_base": 4,
+      "group_size": 128,
+      "avg_bits": 4.2,
+      "skip_layers": [],
+      "ppl": {
+        "wikitext2": {
+          "perplexity": 30.91,
+          "nll": 3.4312
+        },
+        "ptb": {
+          "perplexity": 36.81,
+          "nll": 3.6057
+        },
+        "c4": {
+          "perplexity": 29.41,
+          "nll": 3.3814
+        }
+      },
+      "perplexity": 30.91,
+      "eval_time_seconds": 35.7,
+      "total_params": 123626496
+    },
+    {
+      "label": "opt-125m_RTN_W3_g128",
+      "model": "facebook/opt-125m",
+      "bits_base": 3,
+      "group_size": 128,
+      "avg_bits": 3.2,
+      "skip_layers": [],
+      "ppl": {
+        "wikitext2": {
+          "perplexity": 62.79,
+          "nll": 4.1399
+        },
+        "ptb": {
+          "perplexity": 72.08,
+          "nll": 4.2777
+        },
+        "c4": {
+          "perplexity": 71.38,
+          "nll": 4.2681
+        }
+      },
+      "perplexity": 62.79,
+      "eval_time_seconds": 35.1,
+      "total_params": 123626496
+    },
+    {
+      "label": "opt-125m_RTN_W4_g64",
+      "model": "facebook/opt-125m",
+      "bits_base": 4,
+      "group_size": 64,
+      "avg_bits": 4.2,
+      "skip_layers": [],
+      "ppl": {
+        "wikitext2": {
+          "perplexity": 30.08,
+          "nll": 3.4039
+        }
+      },
+      "perplexity": 30.08,
+      "eval_time_seconds": 12.6,
+      "total_params": 123626496
+    },
+    {
+      "label": "opt-125m_MIXED_W3_protect_top1",
+      "model": "facebook/opt-125m",
+      "bits_base": 3,
+      "group_size": 128,
+      "avg_bits": 3.93,
+      "skip_layers": [
+        "layers.6."
+      ],
+      "ppl": {
+        "wikitext2": {
+          "perplexity": 55.53,
+          "nll": 4.017
+        },
+        "ptb": {
+          "perplexity": 65.32,
+          "nll": 4.1793
+        },
+        "c4": {
+          "perplexity": 57.96,
+          "nll": 4.0598
+        }
+      },
+      "perplexity": 55.53,
+      "eval_time_seconds": 90.6,
+      "total_params": 123626496
+    },
+    {
+      "label": "opt-125m_MIXED_W3_protect_random1",
+      "model": "facebook/opt-125m",
+      "bits_base": 3,
+      "group_size": 128,
+      "avg_bits": 3.93,
+      "skip_layers": [
+        "layers.10."
+      ],
+      "ppl": {
+        "wikitext2": {
+          "perplexity": 60.11,
+          "nll": 4.0962
+        },
+        "ptb": {
+          "perplexity": 67.96,
+          "nll": 4.2189
+        },
+        "c4": {
+          "perplexity": 68.47,
+          "nll": 4.2264
+        }
+      },
+      "perplexity": 60.11,
+      "eval_time_seconds": 106.4,
+      "total_params": 123626496
+    },
+    {
+      "label": "opt-125m_MIXED_W3_protect_top2",
+      "model": "facebook/opt-125m",
+      "bits_base": 3,
+      "group_size": 128,
+      "avg_bits": 4.66,
+      "skip_layers": [
+        "layers.6.",
+        "layers.5."
+      ],
+      "ppl": {
+        "wikitext2": {
+          "perplexity": 51.13,
+          "nll": 3.9344
+        },
+        "ptb": {
+          "perplexity": 58.52,
+          "nll": 4.0693
+        },
+        "c4": {
+          "perplexity": 53.91,
+          "nll": 3.9873
+        }
+      },
+      "perplexity": 51.13,
+      "eval_time_seconds": 76.5,
+      "total_params": 123626496
+    },
+    {
+      "label": "opt-125m_MIXED_W3_protect_random2",
+      "model": "facebook/opt-125m",
+      "bits_base": 3,
+      "group_size": 128,
+      "avg_bits": 4.66,
+      "skip_layers": [
+        "layers.10.",
+        "layers.1."
+      ],
+      "ppl": {
+        "wikitext2": {
+          "perplexity": 49.63,
+          "nll": 3.9047
+        },
+        "ptb": {
+          "perplexity": 57.46,
+          "nll": 4.0511
+        },
+        "c4": {
+          "perplexity": 55.93,
+          "nll": 4.0241
+        }
+      },
+      "perplexity": 49.63,
+      "eval_time_seconds": 2058.4,
+      "total_params": 123626496
+    },
+    {
+      "label": "opt-125m_MIXED_W3_protect_top4",
+      "model": "facebook/opt-125m",
+      "bits_base": 3,
+      "group_size": 128,
+      "avg_bits": 6.13,
+      "skip_layers": [
+        "layers.6.",
+        "layers.5.",
+        "layers.7.",
+        "layers.11."
+      ],
+      "ppl": {
+        "wikitext2": {
+          "perplexity": 45.11,
+          "nll": 3.8092
+        },
+        "ptb": {
+          "perplexity": 53.25,
+          "nll": 3.975
+        },
+        "c4": {
+          "perplexity": 48.52,
+          "nll": 3.8819
+        }
+      },
+      "perplexity": 45.11,
+      "eval_time_seconds": 50.5,
+      "total_params": 123626496
+    },
+    {
+      "label": "opt-125m_MIXED_W3_protect_random4",
+      "model": "facebook/opt-125m",
+      "bits_base": 3,
+      "group_size": 128,
+      "avg_bits": 6.13,
+      "skip_layers": [
+        "layers.10.",
+        "layers.1.",
+        "layers.0.",
+        "layers.4."
+      ],
+      "ppl": {
+        "wikitext2": {
+          "perplexity": 43.4,
+          "nll": 3.7705
+        },
+        "ptb": {
+          "perplexity": 50.72,
+          "nll": 3.9264
+        },
+        "c4": {
+          "perplexity": 42.51,
+          "nll": 3.7497
+        }
+      },
+      "perplexity": 43.4,
+      "eval_time_seconds": 76.2,
+      "total_params": 123626496
+    },
+    {
+      "label": "opt-125m_MIXED_W3_protect_bottom2",
+      "model": "facebook/opt-125m",
+      "bits_base": 3,
+      "group_size": 128,
+      "avg_bits": 4.66,
+      "skip_layers": [
+        "layers.3.",
+        "layers.0."
+      ],
+      "ppl": {
+        "wikitext2": {
+          "perplexity": 56.38,
+          "nll": 4.0321
+        },
+        "ptb": {
+          "perplexity": 65.03,
+          "nll": 4.1749
+        },
+        "c4": {
+          "perplexity": 56.33,
+          "nll": 4.0313
+        }
+      },
+      "perplexity": 56.38,
+      "eval_time_seconds": 46.3,
+      "total_params": 123626496
+    },
+    {
+      "label": "opt-125m_MIXED_W4_protect_top1",
+      "model": "facebook/opt-125m",
+      "bits_base": 4,
+      "group_size": 128,
+      "avg_bits": 4.87,
+      "skip_layers": [
+        "layers.6."
+      ],
+      "ppl": {
+        "wikitext2": {
+          "perplexity": 30.3,
+          "nll": 3.4112
+        }
+      },
+      "perplexity": 30.3,
+      "eval_time_seconds": 20.7,
+      "total_params": 123626496
+    },
+    {
+      "label": "opt-125m_MIXED_W4_protect_top2",
+      "model": "facebook/opt-125m",
+      "bits_base": 4,
+      "group_size": 128,
+      "avg_bits": 5.55,
+      "skip_layers": [
+        "layers.6.",
+        "layers.5."
+      ],
+      "ppl": {
+        "wikitext2": {
+          "perplexity": 29.81,
+          "nll": 3.3947
+        }
+      },
+      "perplexity": 29.81,
+      "eval_time_seconds": 21.1,
+      "total_params": 123626496
+    }
+  ]
+}

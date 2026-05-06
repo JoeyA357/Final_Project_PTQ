@@ -1,0 +1,2365 @@
+{
+  "config": {
+    "bits": 4,
+    "group_size": 128,
+    "max_length": 2048,
+    "eval_split": "validation",
+    "baseline_ppl": 22.787001561673538
+  },
+  "results": {
+    "model.decoder.project_out": {
+      "sensitivity": 0.2872095868423621,
+      "ppl_quantized": 23.0742111485159,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 524288,
+      "block_idx": null,
+      "component": "project_out",
+      "shape": [
+        512,
+        1024
+      ]
+    },
+    "model.decoder.project_in": {
+      "sensitivity": 0.14278785029927832,
+      "ppl_quantized": 22.929789411972816,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 524288,
+      "block_idx": null,
+      "component": "project_in",
+      "shape": [
+        1024,
+        512
+      ]
+    },
+    "model.decoder.layers.0.self_attn.k_proj": {
+      "sensitivity": 0.0,
+      "ppl_quantized": 22.787001561673538,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 0,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.0.self_attn.v_proj": {
+      "sensitivity": -0.002919655851755465,
+      "ppl_quantized": 22.784081905821782,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 0,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.0.self_attn.q_proj": {
+      "sensitivity": 0.001824974896241116,
+      "ppl_quantized": 22.78882653656978,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 0,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.0.self_attn.out_proj": {
+      "sensitivity": 0.009491465656946474,
+      "ppl_quantized": 22.796493027330484,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 0,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.0.fc1": {
+      "sensitivity": -0.035375607490330196,
+      "ppl_quantized": 22.751625954183208,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 0,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.0.fc2": {
+      "sensitivity": -0.008393002321927412,
+      "ppl_quantized": 22.77860855935161,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 0,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "model.decoder.layers.1.self_attn.k_proj": {
+      "sensitivity": -0.004014430348508569,
+      "ppl_quantized": 22.78298713132503,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 1,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.1.self_attn.v_proj": {
+      "sensitivity": 0.04237707785978273,
+      "ppl_quantized": 22.82937863953332,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 1,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.1.self_attn.q_proj": {
+      "sensitivity": -0.0014598746901270943,
+      "ppl_quantized": 22.78554168698341,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 1,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.1.self_attn.out_proj": {
+      "sensitivity": -0.016418198826354313,
+      "ppl_quantized": 22.770583362847184,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 1,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.1.fc1": {
+      "sensitivity": 0.033602945526737926,
+      "ppl_quantized": 22.820604507200276,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 1,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.1.fc2": {
+      "sensitivity": -0.028086164969614913,
+      "ppl_quantized": 22.758915396703923,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 1,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "model.decoder.layers.2.self_attn.k_proj": {
+      "sensitivity": 0.00511029803891816,
+      "ppl_quantized": 22.792111859712456,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 2,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.2.self_attn.v_proj": {
+      "sensitivity": -0.03027324291721456,
+      "ppl_quantized": 22.756728318756323,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 2,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.2.self_attn.q_proj": {
+      "sensitivity": -0.006203821532874798,
+      "ppl_quantized": 22.780797740140663,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 2,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.2.self_attn.out_proj": {
+      "sensitivity": -0.010946780686488466,
+      "ppl_quantized": 22.77605478098705,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 2,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.2.fc1": {
+      "sensitivity": 0.0003649832870564751,
+      "ppl_quantized": 22.787366544960594,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 2,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.2.fc2": {
+      "sensitivity": 0.010952042001871831,
+      "ppl_quantized": 22.79795360367541,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 2,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "model.decoder.layers.3.self_attn.k_proj": {
+      "sensitivity": 0.0029200299897311766,
+      "ppl_quantized": 22.78992159166327,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 3,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.3.self_attn.v_proj": {
+      "sensitivity": 0.04128012685625748,
+      "ppl_quantized": 22.828281688529795,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 3,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.3.self_attn.q_proj": {
+      "sensitivity": 0.0003649832870564751,
+      "ppl_quantized": 22.787366544960594,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 3,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.3.self_attn.out_proj": {
+      "sensitivity": -0.009852339304995184,
+      "ppl_quantized": 22.777149222368543,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 3,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.3.fc1": {
+      "sensitivity": -0.13790855039407646,
+      "ppl_quantized": 22.64909301127946,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 3,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.3.fc2": {
+      "sensitivity": 0.008030982885475879,
+      "ppl_quantized": 22.795032544559014,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 3,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "model.decoder.layers.4.self_attn.k_proj": {
+      "sensitivity": -0.006203821532874798,
+      "ppl_quantized": 22.780797740140663,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 4,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.4.self_attn.v_proj": {
+      "sensitivity": 0.06396116284546949,
+      "ppl_quantized": 22.850962724519007,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 4,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.4.self_attn.q_proj": {
+      "sensitivity": 0.013143081982597948,
+      "ppl_quantized": 22.800144643656136,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 4,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.4.self_attn.out_proj": {
+      "sensitivity": 0.007665876812755101,
+      "ppl_quantized": 22.794667438486293,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 4,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.4.fc1": {
+      "sensitivity": 0.03287192006788686,
+      "ppl_quantized": 22.819873481741425,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 4,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.4.fc2": {
+      "sensitivity": 0.003285060047407029,
+      "ppl_quantized": 22.790286621720945,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 4,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "model.decoder.layers.5.self_attn.k_proj": {
+      "sensitivity": -0.033189019915027984,
+      "ppl_quantized": 22.75381254175851,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 5,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.5.self_attn.v_proj": {
+      "sensitivity": -0.020794386968685075,
+      "ppl_quantized": 22.766207174704853,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 5,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.5.self_attn.q_proj": {
+      "sensitivity": 0.016064796186615382,
+      "ppl_quantized": 22.803066357860153,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 5,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.5.self_attn.out_proj": {
+      "sensitivity": -0.011311582793997133,
+      "ppl_quantized": 22.77568997887954,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 5,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.5.fc1": {
+      "sensitivity": 0.04091448823485777,
+      "ppl_quantized": 22.827916049908396,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 5,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.5.fc2": {
+      "sensitivity": 0.05517873499019643,
+      "ppl_quantized": 22.842180296663734,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 5,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "model.decoder.layers.6.self_attn.k_proj": {
+      "sensitivity": -0.004744250788469628,
+      "ppl_quantized": 22.78225731088507,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 6,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.6.self_attn.v_proj": {
+      "sensitivity": 0.05737402545998904,
+      "ppl_quantized": 22.844375587133527,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 6,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.6.self_attn.q_proj": {
+      "sensitivity": 0.0007299724201246249,
+      "ppl_quantized": 22.787731534093663,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 6,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.6.self_attn.out_proj": {
+      "sensitivity": 0.0007299724201246249,
+      "ppl_quantized": 22.787731534093663,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 6,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.6.fc1": {
+      "sensitivity": 0.06066735676320789,
+      "ppl_quantized": 22.847668918436746,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 6,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.6.fc2": {
+      "sensitivity": -0.010581972735874245,
+      "ppl_quantized": 22.776419588937664,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 6,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "model.decoder.layers.7.self_attn.k_proj": {
+      "sensitivity": -0.006203821532874798,
+      "ppl_quantized": 22.780797740140663,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 7,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.7.self_attn.v_proj": {
+      "sensitivity": -0.033189019915027984,
+      "ppl_quantized": 22.75381254175851,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 7,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.7.self_attn.q_proj": {
+      "sensitivity": 0.01277789402982421,
+      "ppl_quantized": 22.799779455703362,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 7,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.7.self_attn.out_proj": {
+      "sensitivity": 0.010952042001871831,
+      "ppl_quantized": 22.79795360367541,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 7,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.7.fc1": {
+      "sensitivity": 0.04420544666913884,
+      "ppl_quantized": 22.831207008342677,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 7,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.7.fc2": {
+      "sensitivity": -0.029179730216309707,
+      "ppl_quantized": 22.75782183145723,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 7,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "model.decoder.layers.8.self_attn.k_proj": {
+      "sensitivity": 0.01423868093694125,
+      "ppl_quantized": 22.80124024261048,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 8,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.8.self_attn.v_proj": {
+      "sensitivity": 0.028851698609351217,
+      "ppl_quantized": 22.81585326028289,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 8,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.8.self_attn.q_proj": {
+      "sensitivity": 0.0,
+      "ppl_quantized": 22.787001561673538,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 8,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.8.self_attn.out_proj": {
+      "sensitivity": -0.0007299490365006989,
+      "ppl_quantized": 22.786271612637037,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 8,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.8.fc1": {
+      "sensitivity": 0.08190243919990792,
+      "ppl_quantized": 22.868904000873446,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 8,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.8.fc2": {
+      "sensitivity": 0.0,
+      "ppl_quantized": 22.787001561673538,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 8,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "model.decoder.layers.9.self_attn.k_proj": {
+      "sensitivity": 0.01277789402982421,
+      "ppl_quantized": 22.799779455703362,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 9,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.9.self_attn.v_proj": {
+      "sensitivity": 0.05664223852856054,
+      "ppl_quantized": 22.8436438002021,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 9,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.9.self_attn.q_proj": {
+      "sensitivity": -0.0036495113612531327,
+      "ppl_quantized": 22.783352050312285,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 9,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.9.self_attn.out_proj": {
+      "sensitivity": 0.013143081982597948,
+      "ppl_quantized": 22.800144643656136,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 9,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.9.fc1": {
+      "sensitivity": 0.021178696976690503,
+      "ppl_quantized": 22.80818025865023,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 9,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.9.fc2": {
+      "sensitivity": -0.020794386968685075,
+      "ppl_quantized": 22.766207174704853,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 9,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "model.decoder.layers.10.self_attn.k_proj": {
+      "sensitivity": 0.04457113800237167,
+      "ppl_quantized": 22.83157269967591,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 10,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.10.self_attn.v_proj": {
+      "sensitivity": 0.012047535671747767,
+      "ppl_quantized": 22.799049097345286,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 10,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.10.self_attn.q_proj": {
+      "sensitivity": 0.009856600970429952,
+      "ppl_quantized": 22.796858162643968,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 10,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.10.self_attn.out_proj": {
+      "sensitivity": 0.02446681022490438,
+      "ppl_quantized": 22.811468371898442,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 10,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.10.fc1": {
+      "sensitivity": 0.0259283460434645,
+      "ppl_quantized": 22.812929907717002,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 10,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.10.fc2": {
+      "sensitivity": 0.0021899874142405906,
+      "ppl_quantized": 22.78919154908778,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 10,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "model.decoder.layers.11.self_attn.k_proj": {
+      "sensitivity": -0.0018248287486031245,
+      "ppl_quantized": 22.785176732924935,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 11,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.11.self_attn.v_proj": {
+      "sensitivity": 0.09875808907347405,
+      "ppl_quantized": 22.885759650747012,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 11,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.11.self_attn.q_proj": {
+      "sensitivity": -0.01568875235661693,
+      "ppl_quantized": 22.77131280931692,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 11,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.11.self_attn.out_proj": {
+      "sensitivity": 0.016795283236017866,
+      "ppl_quantized": 22.803796844909556,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 11,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.11.fc1": {
+      "sensitivity": -0.02662799623178813,
+      "ppl_quantized": 22.76037356544175,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 11,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.11.fc2": {
+      "sensitivity": 0.035796162414921895,
+      "ppl_quantized": 22.82279772408846,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 11,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "model.decoder.layers.12.self_attn.k_proj": {
+      "sensitivity": 0.016064796186615382,
+      "ppl_quantized": 22.803066357860153,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 12,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.12.self_attn.v_proj": {
+      "sensitivity": 0.09252738038927077,
+      "ppl_quantized": 22.87952894206281,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 12,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.12.self_attn.q_proj": {
+      "sensitivity": 0.008030982885475879,
+      "ppl_quantized": 22.795032544559014,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 12,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.12.self_attn.out_proj": {
+      "sensitivity": -0.015324020358981727,
+      "ppl_quantized": 22.771677541314556,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 12,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.12.fc1": {
+      "sensitivity": 0.011682365266253214,
+      "ppl_quantized": 22.79868392693979,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 12,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.12.fc2": {
+      "sensitivity": 0.019717465449701876,
+      "ppl_quantized": 22.80671902712324,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 12,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "model.decoder.layers.13.self_attn.k_proj": {
+      "sensitivity": 0.007665876812755101,
+      "ppl_quantized": 22.794667438486293,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 13,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.13.self_attn.v_proj": {
+      "sensitivity": 0.09802497646269615,
+      "ppl_quantized": 22.885026538136234,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 13,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.13.self_attn.q_proj": {
+      "sensitivity": -0.009487513824524285,
+      "ppl_quantized": 22.777514047849014,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 13,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.13.self_attn.out_proj": {
+      "sensitivity": -0.013865033947727312,
+      "ppl_quantized": 22.77313652772581,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 13,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.13.fc1": {
+      "sensitivity": 0.009491465656946474,
+      "ppl_quantized": 22.796493027330484,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 13,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.13.fc2": {
+      "sensitivity": 0.006205510999670594,
+      "ppl_quantized": 22.79320707267321,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 13,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "model.decoder.layers.14.self_attn.k_proj": {
+      "sensitivity": -0.0014598746901270943,
+      "ppl_quantized": 22.78554168698341,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 14,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.14.self_attn.v_proj": {
+      "sensitivity": 0.02446681022490438,
+      "ppl_quantized": 22.811468371898442,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 14,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.14.self_attn.q_proj": {
+      "sensitivity": 0.016430036786253766,
+      "ppl_quantized": 22.80343159845979,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 14,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.14.self_attn.out_proj": {
+      "sensitivity": 0.008761212574906807,
+      "ppl_quantized": 22.795762774248445,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 14,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.14.fc1": {
+      "sensitivity": 0.015699561436999687,
+      "ppl_quantized": 22.802701123110538,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 14,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.14.fc2": {
+      "sensitivity": 0.016430036786253766,
+      "ppl_quantized": 22.80343159845979,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 14,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "model.decoder.layers.15.self_attn.k_proj": {
+      "sensitivity": 0.008030982885475879,
+      "ppl_quantized": 22.795032544559014,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 15,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.15.self_attn.v_proj": {
+      "sensitivity": 0.11049108531311091,
+      "ppl_quantized": 22.89749264698665,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 15,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.15.self_attn.q_proj": {
+      "sensitivity": -0.011676379058510378,
+      "ppl_quantized": 22.775325182615028,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 15,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.15.self_attn.out_proj": {
+      "sensitivity": -0.01021715894207631,
+      "ppl_quantized": 22.77678440273146,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 15,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.15.fc1": {
+      "sensitivity": 0.042011421668625815,
+      "ppl_quantized": 22.829012983342164,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 15,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.15.fc2": {
+      "sensitivity": 0.021909347847845595,
+      "ppl_quantized": 22.808910909521384,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 15,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "model.decoder.layers.16.self_attn.k_proj": {
+      "sensitivity": 0.017525793686282043,
+      "ppl_quantized": 22.80452735535982,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 16,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.16.self_attn.v_proj": {
+      "sensitivity": -0.0003649774411620399,
+      "ppl_quantized": 22.786636584232376,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 16,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.16.self_attn.q_proj": {
+      "sensitivity": -0.0014598746901270943,
+      "ppl_quantized": 22.78554168698341,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 16,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.16.self_attn.out_proj": {
+      "sensitivity": -0.006568699607949924,
+      "ppl_quantized": 22.780432862065588,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 16,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.16.fc1": {
+      "sensitivity": 0.007665876812755101,
+      "ppl_quantized": 22.794667438486293,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 16,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.16.fc2": {
+      "sensitivity": -0.0018248287486031245,
+      "ppl_quantized": 22.785176732924935,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 16,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "model.decoder.layers.17.self_attn.k_proj": {
+      "sensitivity": 0.006935682210841065,
+      "ppl_quantized": 22.79393724388438,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 17,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.17.self_attn.v_proj": {
+      "sensitivity": 0.08116986653578806,
+      "ppl_quantized": 22.868171428209326,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 17,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.17.self_attn.q_proj": {
+      "sensitivity": 0.0003649832870564751,
+      "ppl_quantized": 22.787366544960594,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 17,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.17.self_attn.out_proj": {
+      "sensitivity": 0.0029200299897311766,
+      "ppl_quantized": 22.78992159166327,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 17,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.17.fc1": {
+      "sensitivity": 0.048959890900572844,
+      "ppl_quantized": 22.83596145257411,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 17,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.17.fc2": {
+      "sensitivity": 0.012412711926245379,
+      "ppl_quantized": 22.799414273599783,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 17,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "model.decoder.layers.18.self_attn.k_proj": {
+      "sensitivity": 0.02519756642944415,
+      "ppl_quantized": 22.812199128102982,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 18,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.18.self_attn.v_proj": {
+      "sensitivity": 0.014603892287389897,
+      "ppl_quantized": 22.801605453960928,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 18,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.18.self_attn.q_proj": {
+      "sensitivity": 0.008761212574906807,
+      "ppl_quantized": 22.795762774248445,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 18,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.18.self_attn.out_proj": {
+      "sensitivity": 0.0010949673992755038,
+      "ppl_quantized": 22.788096529072813,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 18,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.18.fc1": {
+      "sensitivity": 0.02446681022490438,
+      "ppl_quantized": 22.811468371898442,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 18,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.18.fc2": {
+      "sensitivity": 0.025562953310217296,
+      "ppl_quantized": 22.812564514983755,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 18,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "model.decoder.layers.19.self_attn.k_proj": {
+      "sensitivity": 0.004745238746554747,
+      "ppl_quantized": 22.791746800420093,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 19,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.19.self_attn.v_proj": {
+      "sensitivity": 0.06359516094387985,
+      "ppl_quantized": 22.850596722617418,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 19,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.19.self_attn.q_proj": {
+      "sensitivity": 0.009491465656946474,
+      "ppl_quantized": 22.796493027330484,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 19,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.19.self_attn.out_proj": {
+      "sensitivity": 0.001824974896241116,
+      "ppl_quantized": 22.78882653656978,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 19,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.19.fc1": {
+      "sensitivity": 0.05481287375599919,
+      "ppl_quantized": 22.841814435429537,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 19,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.19.fc2": {
+      "sensitivity": 0.0135082757846412,
+      "ppl_quantized": 22.80050983745818,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 19,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "model.decoder.layers.20.self_attn.k_proj": {
+      "sensitivity": 0.001824974896241116,
+      "ppl_quantized": 22.78882653656978,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 20,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.20.self_attn.v_proj": {
+      "sensitivity": 0.10865740821698111,
+      "ppl_quantized": 22.89565896989052,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 20,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.20.self_attn.q_proj": {
+      "sensitivity": 0.0007299724201246249,
+      "ppl_quantized": 22.787731534093663,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 20,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.20.self_attn.out_proj": {
+      "sensitivity": 0.0003649832870564751,
+      "ppl_quantized": 22.787366544960594,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 20,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.20.fc1": {
+      "sensitivity": 0.0921609209450267,
+      "ppl_quantized": 22.879162482618565,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 20,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.20.fc2": {
+      "sensitivity": 0.021909347847845595,
+      "ppl_quantized": 22.808910909521384,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 20,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "model.decoder.layers.21.self_attn.k_proj": {
+      "sensitivity": -0.007298438225546988,
+      "ppl_quantized": 22.77970312344799,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 21,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.21.self_attn.v_proj": {
+      "sensitivity": 0.09435976565698923,
+      "ppl_quantized": 22.881361327330527,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 21,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.21.self_attn.q_proj": {
+      "sensitivity": 0.005475363178490511,
+      "ppl_quantized": 22.79247692485203,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 21,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.21.self_attn.out_proj": {
+      "sensitivity": -0.0003649774411620399,
+      "ppl_quantized": 22.786636584232376,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 21,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.21.fc1": {
+      "sensitivity": -0.01751232471849562,
+      "ppl_quantized": 22.769489236955042,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 21,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.21.fc2": {
+      "sensitivity": 0.03725842410758062,
+      "ppl_quantized": 22.82425998578112,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 21,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "model.decoder.layers.22.self_attn.k_proj": {
+      "sensitivity": -0.0025547193293249393,
+      "ppl_quantized": 22.784446842344213,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 22,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.22.self_attn.v_proj": {
+      "sensitivity": -0.024805153929630563,
+      "ppl_quantized": 22.762196407743907,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 22,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.22.self_attn.q_proj": {
+      "sensitivity": 0.0003649832870564751,
+      "ppl_quantized": 22.787366544960594,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 22,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.22.self_attn.out_proj": {
+      "sensitivity": 0.004380185301322115,
+      "ppl_quantized": 22.79138174697486,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 22,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.22.fc1": {
+      "sensitivity": 0.035796162414921895,
+      "ppl_quantized": 22.82279772408846,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 22,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.22.fc2": {
+      "sensitivity": 0.03725842410758062,
+      "ppl_quantized": 22.82425998578112,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 22,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "model.decoder.layers.23.self_attn.k_proj": {
+      "sensitivity": 0.015334332537324968,
+      "ppl_quantized": 22.802335894210863,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 23,
+      "component": "k_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.23.self_attn.v_proj": {
+      "sensitivity": 0.09179446737034525,
+      "ppl_quantized": 22.878796029043883,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 23,
+      "component": "v_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.23.self_attn.q_proj": {
+      "sensitivity": 0.007300776587914726,
+      "ppl_quantized": 22.794302338261453,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 23,
+      "component": "q_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.23.self_attn.out_proj": {
+      "sensitivity": 0.005475363178490511,
+      "ppl_quantized": 22.79247692485203,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 1048576,
+      "block_idx": 23,
+      "component": "out_proj",
+      "shape": [
+        1024,
+        1024
+      ]
+    },
+    "model.decoder.layers.23.fc1": {
+      "sensitivity": 0.07018409218334298,
+      "ppl_quantized": 22.85718565385688,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 23,
+      "component": "fc1",
+      "shape": [
+        4096,
+        1024
+      ]
+    },
+    "model.decoder.layers.23.fc2": {
+      "sensitivity": 0.01423868093694125,
+      "ppl_quantized": 22.80124024261048,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 4194304,
+      "block_idx": 23,
+      "component": "fc2",
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    "lm_head": {
+      "sensitivity": 2.2023158278499757,
+      "ppl_quantized": 24.989317389523514,
+      "ppl_baseline": 22.787001561673538,
+      "num_params": 25739264,
+      "block_idx": null,
+      "component": "lm_head",
+      "shape": [
+        50272,
+        512
+      ]
+    }
+  },
+  "ranking": [
+    [
+      "lm_head",
+      2.2023158278499757
+    ],
+    [
+      "model.decoder.project_out",
+      0.2872095868423621
+    ],
+    [
+      "model.decoder.project_in",
+      0.14278785029927832
+    ],
+    [
+      "model.decoder.layers.15.self_attn.v_proj",
+      0.11049108531311091
+    ],
+    [
+      "model.decoder.layers.20.self_attn.v_proj",
+      0.10865740821698111
+    ],
+    [
+      "model.decoder.layers.11.self_attn.v_proj",
+      0.09875808907347405
+    ],
+    [
+      "model.decoder.layers.13.self_attn.v_proj",
+      0.09802497646269615
+    ],
+    [
+      "model.decoder.layers.21.self_attn.v_proj",
+      0.09435976565698923
+    ],
+    [
+      "model.decoder.layers.12.self_attn.v_proj",
+      0.09252738038927077
+    ],
+    [
+      "model.decoder.layers.20.fc1",
+      0.0921609209450267
+    ],
+    [
+      "model.decoder.layers.23.self_attn.v_proj",
+      0.09179446737034525
+    ],
+    [
+      "model.decoder.layers.8.fc1",
+      0.08190243919990792
+    ],
+    [
+      "model.decoder.layers.17.self_attn.v_proj",
+      0.08116986653578806
+    ],
+    [
+      "model.decoder.layers.23.fc1",
+      0.07018409218334298
+    ],
+    [
+      "model.decoder.layers.4.self_attn.v_proj",
+      0.06396116284546949
+    ],
+    [
+      "model.decoder.layers.19.self_attn.v_proj",
+      0.06359516094387985
+    ],
+    [
+      "model.decoder.layers.6.fc1",
+      0.06066735676320789
+    ],
+    [
+      "model.decoder.layers.6.self_attn.v_proj",
+      0.05737402545998904
+    ],
+    [
+      "model.decoder.layers.9.self_attn.v_proj",
+      0.05664223852856054
+    ],
+    [
+      "model.decoder.layers.5.fc2",
+      0.05517873499019643
+    ],
+    [
+      "model.decoder.layers.19.fc1",
+      0.05481287375599919
+    ],
+    [
+      "model.decoder.layers.17.fc1",
+      0.048959890900572844
+    ],
+    [
+      "model.decoder.layers.10.self_attn.k_proj",
+      0.04457113800237167
+    ],
+    [
+      "model.decoder.layers.7.fc1",
+      0.04420544666913884
+    ],
+    [
+      "model.decoder.layers.1.self_attn.v_proj",
+      0.04237707785978273
+    ],
+    [
+      "model.decoder.layers.15.fc1",
+      0.042011421668625815
+    ],
+    [
+      "model.decoder.layers.3.self_attn.v_proj",
+      0.04128012685625748
+    ],
+    [
+      "model.decoder.layers.5.fc1",
+      0.04091448823485777
+    ],
+    [
+      "model.decoder.layers.21.fc2",
+      0.03725842410758062
+    ],
+    [
+      "model.decoder.layers.22.fc2",
+      0.03725842410758062
+    ],
+    [
+      "model.decoder.layers.11.fc2",
+      0.035796162414921895
+    ],
+    [
+      "model.decoder.layers.22.fc1",
+      0.035796162414921895
+    ],
+    [
+      "model.decoder.layers.1.fc1",
+      0.033602945526737926
+    ],
+    [
+      "model.decoder.layers.4.fc1",
+      0.03287192006788686
+    ],
+    [
+      "model.decoder.layers.8.self_attn.v_proj",
+      0.028851698609351217
+    ],
+    [
+      "model.decoder.layers.10.fc1",
+      0.0259283460434645
+    ],
+    [
+      "model.decoder.layers.18.fc2",
+      0.025562953310217296
+    ],
+    [
+      "model.decoder.layers.18.self_attn.k_proj",
+      0.02519756642944415
+    ],
+    [
+      "model.decoder.layers.10.self_attn.out_proj",
+      0.02446681022490438
+    ],
+    [
+      "model.decoder.layers.14.self_attn.v_proj",
+      0.02446681022490438
+    ],
+    [
+      "model.decoder.layers.18.fc1",
+      0.02446681022490438
+    ],
+    [
+      "model.decoder.layers.15.fc2",
+      0.021909347847845595
+    ],
+    [
+      "model.decoder.layers.20.fc2",
+      0.021909347847845595
+    ],
+    [
+      "model.decoder.layers.9.fc1",
+      0.021178696976690503
+    ],
+    [
+      "model.decoder.layers.12.fc2",
+      0.019717465449701876
+    ],
+    [
+      "model.decoder.layers.16.self_attn.k_proj",
+      0.017525793686282043
+    ],
+    [
+      "model.decoder.layers.11.self_attn.out_proj",
+      0.016795283236017866
+    ],
+    [
+      "model.decoder.layers.14.self_attn.q_proj",
+      0.016430036786253766
+    ],
+    [
+      "model.decoder.layers.14.fc2",
+      0.016430036786253766
+    ],
+    [
+      "model.decoder.layers.5.self_attn.q_proj",
+      0.016064796186615382
+    ],
+    [
+      "model.decoder.layers.12.self_attn.k_proj",
+      0.016064796186615382
+    ],
+    [
+      "model.decoder.layers.14.fc1",
+      0.015699561436999687
+    ],
+    [
+      "model.decoder.layers.23.self_attn.k_proj",
+      0.015334332537324968
+    ],
+    [
+      "model.decoder.layers.18.self_attn.v_proj",
+      0.014603892287389897
+    ],
+    [
+      "model.decoder.layers.8.self_attn.k_proj",
+      0.01423868093694125
+    ],
+    [
+      "model.decoder.layers.23.fc2",
+      0.01423868093694125
+    ],
+    [
+      "model.decoder.layers.19.fc2",
+      0.0135082757846412
+    ],
+    [
+      "model.decoder.layers.4.self_attn.q_proj",
+      0.013143081982597948
+    ],
+    [
+      "model.decoder.layers.9.self_attn.out_proj",
+      0.013143081982597948
+    ],
+    [
+      "model.decoder.layers.7.self_attn.q_proj",
+      0.01277789402982421
+    ],
+    [
+      "model.decoder.layers.9.self_attn.k_proj",
+      0.01277789402982421
+    ],
+    [
+      "model.decoder.layers.17.fc2",
+      0.012412711926245379
+    ],
+    [
+      "model.decoder.layers.10.self_attn.v_proj",
+      0.012047535671747767
+    ],
+    [
+      "model.decoder.layers.12.fc1",
+      0.011682365266253214
+    ],
+    [
+      "model.decoder.layers.2.fc2",
+      0.010952042001871831
+    ],
+    [
+      "model.decoder.layers.7.self_attn.out_proj",
+      0.010952042001871831
+    ],
+    [
+      "model.decoder.layers.10.self_attn.q_proj",
+      0.009856600970429952
+    ],
+    [
+      "model.decoder.layers.0.self_attn.out_proj",
+      0.009491465656946474
+    ],
+    [
+      "model.decoder.layers.13.fc1",
+      0.009491465656946474
+    ],
+    [
+      "model.decoder.layers.19.self_attn.q_proj",
+      0.009491465656946474
+    ],
+    [
+      "model.decoder.layers.14.self_attn.out_proj",
+      0.008761212574906807
+    ],
+    [
+      "model.decoder.layers.18.self_attn.q_proj",
+      0.008761212574906807
+    ],
+    [
+      "model.decoder.layers.3.fc2",
+      0.008030982885475879
+    ],
+    [
+      "model.decoder.layers.12.self_attn.q_proj",
+      0.008030982885475879
+    ],
+    [
+      "model.decoder.layers.15.self_attn.k_proj",
+      0.008030982885475879
+    ],
+    [
+      "model.decoder.layers.4.self_attn.out_proj",
+      0.007665876812755101
+    ],
+    [
+      "model.decoder.layers.13.self_attn.k_proj",
+      0.007665876812755101
+    ],
+    [
+      "model.decoder.layers.16.fc1",
+      0.007665876812755101
+    ],
+    [
+      "model.decoder.layers.23.self_attn.q_proj",
+      0.007300776587914726
+    ],
+    [
+      "model.decoder.layers.17.self_attn.k_proj",
+      0.006935682210841065
+    ],
+    [
+      "model.decoder.layers.13.fc2",
+      0.006205510999670594
+    ],
+    [
+      "model.decoder.layers.21.self_attn.q_proj",
+      0.005475363178490511
+    ],
+    [
+      "model.decoder.layers.23.self_attn.out_proj",
+      0.005475363178490511
+    ],
+    [
+      "model.decoder.layers.2.self_attn.k_proj",
+      0.00511029803891816
+    ],
+    [
+      "model.decoder.layers.19.self_attn.k_proj",
+      0.004745238746554747
+    ],
+    [
+      "model.decoder.layers.22.self_attn.out_proj",
+      0.004380185301322115
+    ],
+    [
+      "model.decoder.layers.4.fc2",
+      0.003285060047407029
+    ],
+    [
+      "model.decoder.layers.3.self_attn.k_proj",
+      0.0029200299897311766
+    ],
+    [
+      "model.decoder.layers.17.self_attn.out_proj",
+      0.0029200299897311766
+    ],
+    [
+      "model.decoder.layers.10.fc2",
+      0.0021899874142405906
+    ],
+    [
+      "model.decoder.layers.0.self_attn.q_proj",
+      0.001824974896241116
+    ],
+    [
+      "model.decoder.layers.19.self_attn.out_proj",
+      0.001824974896241116
+    ],
+    [
+      "model.decoder.layers.20.self_attn.k_proj",
+      0.001824974896241116
+    ],
+    [
+      "model.decoder.layers.18.self_attn.out_proj",
+      0.0010949673992755038
+    ],
+    [
+      "model.decoder.layers.6.self_attn.q_proj",
+      0.0007299724201246249
+    ],
+    [
+      "model.decoder.layers.6.self_attn.out_proj",
+      0.0007299724201246249
+    ],
+    [
+      "model.decoder.layers.20.self_attn.q_proj",
+      0.0007299724201246249
+    ],
+    [
+      "model.decoder.layers.2.fc1",
+      0.0003649832870564751
+    ],
+    [
+      "model.decoder.layers.3.self_attn.q_proj",
+      0.0003649832870564751
+    ],
+    [
+      "model.decoder.layers.17.self_attn.q_proj",
+      0.0003649832870564751
+    ],
+    [
+      "model.decoder.layers.20.self_attn.out_proj",
+      0.0003649832870564751
+    ],
+    [
+      "model.decoder.layers.22.self_attn.q_proj",
+      0.0003649832870564751
+    ],
+    [
+      "model.decoder.layers.0.self_attn.k_proj",
+      0.0
+    ],
+    [
+      "model.decoder.layers.8.self_attn.q_proj",
+      0.0
+    ],
+    [
+      "model.decoder.layers.8.fc2",
+      0.0
+    ],
+    [
+      "model.decoder.layers.16.self_attn.v_proj",
+      -0.0003649774411620399
+    ],
+    [
+      "model.decoder.layers.21.self_attn.out_proj",
+      -0.0003649774411620399
+    ],
+    [
+      "model.decoder.layers.8.self_attn.out_proj",
+      -0.0007299490365006989
+    ],
+    [
+      "model.decoder.layers.1.self_attn.q_proj",
+      -0.0014598746901270943
+    ],
+    [
+      "model.decoder.layers.14.self_attn.k_proj",
+      -0.0014598746901270943
+    ],
+    [
+      "model.decoder.layers.16.self_attn.q_proj",
+      -0.0014598746901270943
+    ],
+    [
+      "model.decoder.layers.11.self_attn.k_proj",
+      -0.0018248287486031245
+    ],
+    [
+      "model.decoder.layers.16.fc2",
+      -0.0018248287486031245
+    ],
+    [
+      "model.decoder.layers.22.self_attn.k_proj",
+      -0.0025547193293249393
+    ],
+    [
+      "model.decoder.layers.0.self_attn.v_proj",
+      -0.002919655851755465
+    ],
+    [
+      "model.decoder.layers.9.self_attn.q_proj",
+      -0.0036495113612531327
+    ],
+    [
+      "model.decoder.layers.1.self_attn.k_proj",
+      -0.004014430348508569
+    ],
+    [
+      "model.decoder.layers.6.self_attn.k_proj",
+      -0.004744250788469628
+    ],
+    [
+      "model.decoder.layers.2.self_attn.q_proj",
+      -0.006203821532874798
+    ],
+    [
+      "model.decoder.layers.4.self_attn.k_proj",
+      -0.006203821532874798
+    ],
+    [
+      "model.decoder.layers.7.self_attn.k_proj",
+      -0.006203821532874798
+    ],
+    [
+      "model.decoder.layers.16.self_attn.out_proj",
+      -0.006568699607949924
+    ],
+    [
+      "model.decoder.layers.21.self_attn.k_proj",
+      -0.007298438225546988
+    ],
+    [
+      "model.decoder.layers.0.fc2",
+      -0.008393002321927412
+    ],
+    [
+      "model.decoder.layers.13.self_attn.q_proj",
+      -0.009487513824524285
+    ],
+    [
+      "model.decoder.layers.3.self_attn.out_proj",
+      -0.009852339304995184
+    ],
+    [
+      "model.decoder.layers.15.self_attn.out_proj",
+      -0.01021715894207631
+    ],
+    [
+      "model.decoder.layers.6.fc2",
+      -0.010581972735874245
+    ],
+    [
+      "model.decoder.layers.2.self_attn.out_proj",
+      -0.010946780686488466
+    ],
+    [
+      "model.decoder.layers.5.self_attn.out_proj",
+      -0.011311582793997133
+    ],
+    [
+      "model.decoder.layers.15.self_attn.q_proj",
+      -0.011676379058510378
+    ],
+    [
+      "model.decoder.layers.13.self_attn.out_proj",
+      -0.013865033947727312
+    ],
+    [
+      "model.decoder.layers.12.self_attn.out_proj",
+      -0.015324020358981727
+    ],
+    [
+      "model.decoder.layers.11.self_attn.q_proj",
+      -0.01568875235661693
+    ],
+    [
+      "model.decoder.layers.1.self_attn.out_proj",
+      -0.016418198826354313
+    ],
+    [
+      "model.decoder.layers.21.fc1",
+      -0.01751232471849562
+    ],
+    [
+      "model.decoder.layers.5.self_attn.v_proj",
+      -0.020794386968685075
+    ],
+    [
+      "model.decoder.layers.9.fc2",
+      -0.020794386968685075
+    ],
+    [
+      "model.decoder.layers.22.self_attn.v_proj",
+      -0.024805153929630563
+    ],
+    [
+      "model.decoder.layers.11.fc1",
+      -0.02662799623178813
+    ],
+    [
+      "model.decoder.layers.1.fc2",
+      -0.028086164969614913
+    ],
+    [
+      "model.decoder.layers.7.fc2",
+      -0.029179730216309707
+    ],
+    [
+      "model.decoder.layers.2.self_attn.v_proj",
+      -0.03027324291721456
+    ],
+    [
+      "model.decoder.layers.5.self_attn.k_proj",
+      -0.033189019915027984
+    ],
+    [
+      "model.decoder.layers.7.self_attn.v_proj",
+      -0.033189019915027984
+    ],
+    [
+      "model.decoder.layers.0.fc1",
+      -0.035375607490330196
+    ],
+    [
+      "model.decoder.layers.3.fc1",
+      -0.13790855039407646
+    ]
+  ]
+}

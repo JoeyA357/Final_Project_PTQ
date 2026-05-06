@@ -1,0 +1,2652 @@
+{
+  "W4_g128": {
+    "model.decoder.project_out": {
+      "relative_error": 0.06473640003921036,
+      "absolute_error": 3.5999796390533447,
+      "weight_norm": 55.60982131958008,
+      "max_error": 0.008740231394767761,
+      "num_params": 524288,
+      "block_idx": null,
+      "component": "project_out"
+    },
+    "model.decoder.project_in": {
+      "relative_error": 0.08554435897950644,
+      "absolute_error": 3.1697773933410645,
+      "weight_norm": 37.054195404052734,
+      "max_error": 0.00864257663488388,
+      "num_params": 524288,
+      "block_idx": null,
+      "component": "project_in"
+    },
+    "model.decoder.layers.0.self_attn.k_proj": {
+      "relative_error": 0.06181521241444633,
+      "absolute_error": 4.920368194580078,
+      "weight_norm": 79.59801483154297,
+      "max_error": 0.008341468870639801,
+      "num_params": 1048576,
+      "block_idx": 0,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.0.self_attn.v_proj": {
+      "relative_error": 0.10127718331509249,
+      "absolute_error": 1.9295014142990112,
+      "weight_norm": 19.05168914794922,
+      "max_error": 0.005212400108575821,
+      "num_params": 1048576,
+      "block_idx": 0,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.0.self_attn.q_proj": {
+      "relative_error": 0.07282628619027202,
+      "absolute_error": 4.9607062339782715,
+      "weight_norm": 68.11697387695312,
+      "max_error": 0.008402504026889801,
+      "num_params": 1048576,
+      "block_idx": 0,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.0.self_attn.out_proj": {
+      "relative_error": 0.11427795757042526,
+      "absolute_error": 1.3652849197387695,
+      "weight_norm": 11.947053909301758,
+      "max_error": 0.008447259664535522,
+      "num_params": 1048576,
+      "block_idx": 0,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.0.fc1": {
+      "relative_error": 0.09587654493679554,
+      "absolute_error": 6.259499549865723,
+      "weight_norm": 65.28707885742188,
+      "max_error": 0.00789082795381546,
+      "num_params": 4194304,
+      "block_idx": 0,
+      "component": "fc1"
+    },
+    "model.decoder.layers.0.fc2": {
+      "relative_error": 0.09509076777245504,
+      "absolute_error": 5.325735569000244,
+      "weight_norm": 56.00686264038086,
+      "max_error": 0.00857849046587944,
+      "num_params": 4194304,
+      "block_idx": 0,
+      "component": "fc2"
+    },
+    "model.decoder.layers.1.self_attn.k_proj": {
+      "relative_error": 0.09907551381683538,
+      "absolute_error": 3.2690675258636475,
+      "weight_norm": 32.9957160949707,
+      "max_error": 0.00839843600988388,
+      "num_params": 1048576,
+      "block_idx": 1,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.1.self_attn.v_proj": {
+      "relative_error": 0.10074301943674169,
+      "absolute_error": 2.325024366378784,
+      "weight_norm": 23.078763961791992,
+      "max_error": 0.005753581412136555,
+      "num_params": 1048576,
+      "block_idx": 1,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.1.self_attn.q_proj": {
+      "relative_error": 0.09267138654885289,
+      "absolute_error": 3.1617634296417236,
+      "weight_norm": 34.118011474609375,
+      "max_error": 0.008335374295711517,
+      "num_params": 1048576,
+      "block_idx": 1,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.1.self_attn.out_proj": {
+      "relative_error": 0.10295882010125039,
+      "absolute_error": 1.869476079940796,
+      "weight_norm": 18.157512664794922,
+      "max_error": 0.00840454176068306,
+      "num_params": 1048576,
+      "block_idx": 1,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.1.fc1": {
+      "relative_error": 0.09551843338565051,
+      "absolute_error": 6.360171318054199,
+      "weight_norm": 66.58580017089844,
+      "max_error": 0.008333325386047363,
+      "num_params": 4194304,
+      "block_idx": 1,
+      "component": "fc1"
+    },
+    "model.decoder.layers.1.fc2": {
+      "relative_error": 0.09591707172129806,
+      "absolute_error": 5.3073906898498535,
+      "weight_norm": 55.3331184387207,
+      "max_error": 0.012463383376598358,
+      "num_params": 4194304,
+      "block_idx": 1,
+      "component": "fc2"
+    },
+    "model.decoder.layers.2.self_attn.k_proj": {
+      "relative_error": 0.09368109761155984,
+      "absolute_error": 3.553914785385132,
+      "weight_norm": 37.93630599975586,
+      "max_error": 0.0083465576171875,
+      "num_params": 1048576,
+      "block_idx": 2,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.2.self_attn.v_proj": {
+      "relative_error": 0.0981948366771864,
+      "absolute_error": 2.593961477279663,
+      "weight_norm": 26.416475296020508,
+      "max_error": 0.006423951126635075,
+      "num_params": 1048576,
+      "block_idx": 2,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.2.self_attn.q_proj": {
+      "relative_error": 0.09258453437789456,
+      "absolute_error": 3.587266445159912,
+      "weight_norm": 38.745849609375,
+      "max_error": 0.008333325386047363,
+      "num_params": 1048576,
+      "block_idx": 2,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.2.self_attn.out_proj": {
+      "relative_error": 0.1016752099519205,
+      "absolute_error": 2.051372528076172,
+      "weight_norm": 20.175739288330078,
+      "max_error": 0.00848388671875,
+      "num_params": 1048576,
+      "block_idx": 2,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.2.fc1": {
+      "relative_error": 0.09572759204664825,
+      "absolute_error": 6.36576509475708,
+      "weight_norm": 66.49874877929688,
+      "max_error": 0.008325193077325821,
+      "num_params": 4194304,
+      "block_idx": 2,
+      "component": "fc1"
+    },
+    "model.decoder.layers.2.fc2": {
+      "relative_error": 0.09747124274349603,
+      "absolute_error": 5.188050270080566,
+      "weight_norm": 53.226470947265625,
+      "max_error": 0.01246541179716587,
+      "num_params": 4194304,
+      "block_idx": 2,
+      "component": "fc2"
+    },
+    "model.decoder.layers.3.self_attn.k_proj": {
+      "relative_error": 0.09312085795427141,
+      "absolute_error": 3.60149884223938,
+      "weight_norm": 38.675533294677734,
+      "max_error": 0.008333325386047363,
+      "num_params": 1048576,
+      "block_idx": 3,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.3.self_attn.v_proj": {
+      "relative_error": 0.09649201861676208,
+      "absolute_error": 2.7232165336608887,
+      "weight_norm": 28.22219467163086,
+      "max_error": 0.006915286183357239,
+      "num_params": 1048576,
+      "block_idx": 3,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.3.self_attn.q_proj": {
+      "relative_error": 0.09323786887040417,
+      "absolute_error": 3.7008299827575684,
+      "weight_norm": 39.69234848022461,
+      "max_error": 0.008325193077325821,
+      "num_params": 1048576,
+      "block_idx": 3,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.3.self_attn.out_proj": {
+      "relative_error": 0.09951297783010764,
+      "absolute_error": 2.1743288040161133,
+      "weight_norm": 21.849700927734375,
+      "max_error": 0.011189773678779602,
+      "num_params": 1048576,
+      "block_idx": 3,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.3.fc1": {
+      "relative_error": 0.09622960439378542,
+      "absolute_error": 6.3514299392700195,
+      "weight_norm": 66.00286865234375,
+      "max_error": 0.008270263671875,
+      "num_params": 4194304,
+      "block_idx": 3,
+      "component": "fc1"
+    },
+    "model.decoder.layers.3.fc2": {
+      "relative_error": 0.09852167715144791,
+      "absolute_error": 5.161905765533447,
+      "weight_norm": 52.39360427856445,
+      "max_error": 0.012438967823982239,
+      "num_params": 4194304,
+      "block_idx": 3,
+      "component": "fc2"
+    },
+    "model.decoder.layers.4.self_attn.k_proj": {
+      "relative_error": 0.09365766946395247,
+      "absolute_error": 3.6297388076782227,
+      "weight_norm": 38.7553825378418,
+      "max_error": 0.0084075927734375,
+      "num_params": 1048576,
+      "block_idx": 4,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.4.self_attn.v_proj": {
+      "relative_error": 0.09672386914634527,
+      "absolute_error": 2.6289210319519043,
+      "weight_norm": 27.179651260375977,
+      "max_error": 0.006868744269013405,
+      "num_params": 1048576,
+      "block_idx": 4,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.4.self_attn.q_proj": {
+      "relative_error": 0.09306641031424148,
+      "absolute_error": 3.7022292613983154,
+      "weight_norm": 39.78050994873047,
+      "max_error": 0.008333325386047363,
+      "num_params": 1048576,
+      "block_idx": 4,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.4.self_attn.out_proj": {
+      "relative_error": 0.09975564548636344,
+      "absolute_error": 2.1670658588409424,
+      "weight_norm": 21.72374153137207,
+      "max_error": 0.008463546633720398,
+      "num_params": 1048576,
+      "block_idx": 4,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.4.fc1": {
+      "relative_error": 0.09655222623269981,
+      "absolute_error": 6.349735736846924,
+      "weight_norm": 65.76477813720703,
+      "max_error": 0.008235674351453781,
+      "num_params": 4194304,
+      "block_idx": 4,
+      "component": "fc1"
+    },
+    "model.decoder.layers.4.fc2": {
+      "relative_error": 0.09865912533429846,
+      "absolute_error": 5.132823944091797,
+      "weight_norm": 52.025840759277344,
+      "max_error": 0.012471504509449005,
+      "num_params": 4194304,
+      "block_idx": 4,
+      "component": "fc2"
+    },
+    "model.decoder.layers.5.self_attn.k_proj": {
+      "relative_error": 0.09587571739934635,
+      "absolute_error": 3.2418134212493896,
+      "weight_norm": 33.81266403198242,
+      "max_error": 0.00836944580078125,
+      "num_params": 1048576,
+      "block_idx": 5,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.5.self_attn.v_proj": {
+      "relative_error": 0.09676463267635226,
+      "absolute_error": 2.567131996154785,
+      "weight_norm": 26.529651641845703,
+      "max_error": 0.00703023374080658,
+      "num_params": 1048576,
+      "block_idx": 5,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.5.self_attn.q_proj": {
+      "relative_error": 0.09538716815248183,
+      "absolute_error": 3.3268985748291016,
+      "weight_norm": 34.87784194946289,
+      "max_error": 0.008349612355232239,
+      "num_params": 1048576,
+      "block_idx": 5,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.5.self_attn.out_proj": {
+      "relative_error": 0.09983880138536512,
+      "absolute_error": 2.033586025238037,
+      "weight_norm": 20.368694305419922,
+      "max_error": 0.011328116059303284,
+      "num_params": 1048576,
+      "block_idx": 5,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.5.fc1": {
+      "relative_error": 0.09661547198916316,
+      "absolute_error": 6.368810653686523,
+      "weight_norm": 65.91915893554688,
+      "max_error": 0.00831197202205658,
+      "num_params": 4194304,
+      "block_idx": 5,
+      "component": "fc1"
+    },
+    "model.decoder.layers.5.fc2": {
+      "relative_error": 0.09888508908027312,
+      "absolute_error": 5.2729716300964355,
+      "weight_norm": 53.32423400878906,
+      "max_error": 0.012438967823982239,
+      "num_params": 4194304,
+      "block_idx": 5,
+      "component": "fc2"
+    },
+    "model.decoder.layers.6.self_attn.k_proj": {
+      "relative_error": 0.10312448085592832,
+      "absolute_error": 3.509394407272339,
+      "weight_norm": 34.030662536621094,
+      "max_error": 0.00848998874425888,
+      "num_params": 1048576,
+      "block_idx": 6,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.6.self_attn.v_proj": {
+      "relative_error": 0.09836420029980196,
+      "absolute_error": 2.4133191108703613,
+      "weight_norm": 24.534526824951172,
+      "max_error": 0.00702921487390995,
+      "num_params": 1048576,
+      "block_idx": 6,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.6.self_attn.q_proj": {
+      "relative_error": 0.09573314623897686,
+      "absolute_error": 3.4500813484191895,
+      "weight_norm": 36.03852462768555,
+      "max_error": 0.00837097316980362,
+      "num_params": 1048576,
+      "block_idx": 6,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.6.self_attn.out_proj": {
+      "relative_error": 0.100259734028552,
+      "absolute_error": 1.9310290813446045,
+      "weight_norm": 19.260265350341797,
+      "max_error": 0.008772790431976318,
+      "num_params": 1048576,
+      "block_idx": 6,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.6.fc1": {
+      "relative_error": 0.09661606849552103,
+      "absolute_error": 6.419774055480957,
+      "weight_norm": 66.44623565673828,
+      "max_error": 0.00834553875029087,
+      "num_params": 4194304,
+      "block_idx": 6,
+      "component": "fc1"
+    },
+    "model.decoder.layers.6.fc2": {
+      "relative_error": 0.09964486335421546,
+      "absolute_error": 5.432348728179932,
+      "weight_norm": 54.51709747314453,
+      "max_error": 0.01263631135225296,
+      "num_params": 4194304,
+      "block_idx": 6,
+      "component": "fc2"
+    },
+    "model.decoder.layers.7.self_attn.k_proj": {
+      "relative_error": 0.10162274558177717,
+      "absolute_error": 3.593658685684204,
+      "weight_norm": 35.36273956298828,
+      "max_error": 0.00859985500574112,
+      "num_params": 1048576,
+      "block_idx": 7,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.7.self_attn.v_proj": {
+      "relative_error": 0.09776194379581353,
+      "absolute_error": 2.490424394607544,
+      "weight_norm": 25.474374771118164,
+      "max_error": 0.00653584860265255,
+      "num_params": 1048576,
+      "block_idx": 7,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.7.self_attn.q_proj": {
+      "relative_error": 0.09465073158370457,
+      "absolute_error": 3.536466598510742,
+      "weight_norm": 37.36333084106445,
+      "max_error": 0.008390292525291443,
+      "num_params": 1048576,
+      "block_idx": 7,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.7.self_attn.out_proj": {
+      "relative_error": 0.10103772538875243,
+      "absolute_error": 2.0908799171447754,
+      "weight_norm": 20.69405174255371,
+      "max_error": 0.00868326798081398,
+      "num_params": 1048576,
+      "block_idx": 7,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.7.fc1": {
+      "relative_error": 0.09656906615129282,
+      "absolute_error": 6.471953868865967,
+      "weight_norm": 67.01891326904297,
+      "max_error": 0.00848388671875,
+      "num_params": 4194304,
+      "block_idx": 7,
+      "component": "fc1"
+    },
+    "model.decoder.layers.7.fc2": {
+      "relative_error": 0.10128707925955305,
+      "absolute_error": 5.662115573883057,
+      "weight_norm": 55.90165710449219,
+      "max_error": 0.012915045022964478,
+      "num_params": 4194304,
+      "block_idx": 7,
+      "component": "fc2"
+    },
+    "model.decoder.layers.8.self_attn.k_proj": {
+      "relative_error": 0.10183329777730032,
+      "absolute_error": 3.8329877853393555,
+      "weight_norm": 37.639827728271484,
+      "max_error": 0.00866292230784893,
+      "num_params": 1048576,
+      "block_idx": 8,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.8.self_attn.v_proj": {
+      "relative_error": 0.09838985589721819,
+      "absolute_error": 2.500620126724243,
+      "weight_norm": 25.41542625427246,
+      "max_error": 0.007057700306177139,
+      "num_params": 1048576,
+      "block_idx": 8,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.8.self_attn.q_proj": {
+      "relative_error": 0.09496467611804289,
+      "absolute_error": 3.7742278575897217,
+      "weight_norm": 39.743492126464844,
+      "max_error": 0.008551031351089478,
+      "num_params": 1048576,
+      "block_idx": 8,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.8.self_attn.out_proj": {
+      "relative_error": 0.09990441625619667,
+      "absolute_error": 2.1162705421447754,
+      "weight_norm": 21.182952880859375,
+      "max_error": 0.00868072547018528,
+      "num_params": 1048576,
+      "block_idx": 8,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.8.fc1": {
+      "relative_error": 0.09742755667520116,
+      "absolute_error": 6.232530117034912,
+      "weight_norm": 63.970916748046875,
+      "max_error": 0.008367925882339478,
+      "num_params": 4194304,
+      "block_idx": 8,
+      "component": "fc1"
+    },
+    "model.decoder.layers.8.fc2": {
+      "relative_error": 0.10361713059563979,
+      "absolute_error": 5.28973388671875,
+      "weight_norm": 51.05076599121094,
+      "max_error": 0.012512203305959702,
+      "num_params": 4194304,
+      "block_idx": 8,
+      "component": "fc2"
+    },
+    "model.decoder.layers.9.self_attn.k_proj": {
+      "relative_error": 0.09590130210264577,
+      "absolute_error": 3.729390859603882,
+      "weight_norm": 38.88780212402344,
+      "max_error": 0.00876464694738388,
+      "num_params": 1048576,
+      "block_idx": 9,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.9.self_attn.v_proj": {
+      "relative_error": 0.09729280917955144,
+      "absolute_error": 2.476895570755005,
+      "weight_norm": 25.45815658569336,
+      "max_error": 0.006612144410610199,
+      "num_params": 1048576,
+      "block_idx": 9,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.9.self_attn.q_proj": {
+      "relative_error": 0.08941329657334565,
+      "absolute_error": 3.765170097351074,
+      "weight_norm": 42.10973358154297,
+      "max_error": 0.00870462879538536,
+      "num_params": 1048576,
+      "block_idx": 9,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.9.self_attn.out_proj": {
+      "relative_error": 0.10036114028967813,
+      "absolute_error": 2.2194268703460693,
+      "weight_norm": 22.114404678344727,
+      "max_error": 0.009509295225143433,
+      "num_params": 1048576,
+      "block_idx": 9,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.9.fc1": {
+      "relative_error": 0.09793512523262847,
+      "absolute_error": 6.0157389640808105,
+      "weight_norm": 61.42575454711914,
+      "max_error": 0.0083669014275074,
+      "num_params": 4194304,
+      "block_idx": 9,
+      "component": "fc1"
+    },
+    "model.decoder.layers.9.fc2": {
+      "relative_error": 0.10544971079251075,
+      "absolute_error": 4.989158630371094,
+      "weight_norm": 47.31315612792969,
+      "max_error": 0.012390144169330597,
+      "num_params": 4194304,
+      "block_idx": 9,
+      "component": "fc2"
+    },
+    "model.decoder.layers.10.self_attn.k_proj": {
+      "relative_error": 0.09719351113270107,
+      "absolute_error": 3.5551886558532715,
+      "weight_norm": 36.57845687866211,
+      "max_error": 0.008351646363735199,
+      "num_params": 1048576,
+      "block_idx": 10,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.10.self_attn.v_proj": {
+      "relative_error": 0.09684885720882448,
+      "absolute_error": 2.585023880004883,
+      "weight_norm": 26.691320419311523,
+      "max_error": 0.007144927978515625,
+      "num_params": 1048576,
+      "block_idx": 10,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.10.self_attn.q_proj": {
+      "relative_error": 0.09586069503741125,
+      "absolute_error": 3.617086172103882,
+      "weight_norm": 37.73273468017578,
+      "max_error": 0.0085296630859375,
+      "num_params": 1048576,
+      "block_idx": 10,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.10.self_attn.out_proj": {
+      "relative_error": 0.09997283895642724,
+      "absolute_error": 2.5264885425567627,
+      "weight_norm": 25.27174949645996,
+      "max_error": 0.008575439453125,
+      "num_params": 1048576,
+      "block_idx": 10,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.10.fc1": {
+      "relative_error": 0.09789616747296213,
+      "absolute_error": 6.063697814941406,
+      "weight_norm": 61.940093994140625,
+      "max_error": 0.00834350660443306,
+      "num_params": 4194304,
+      "block_idx": 10,
+      "component": "fc1"
+    },
+    "model.decoder.layers.10.fc2": {
+      "relative_error": 0.1042901891109551,
+      "absolute_error": 5.050009250640869,
+      "weight_norm": 48.42266845703125,
+      "max_error": 0.01239827275276184,
+      "num_params": 4194304,
+      "block_idx": 10,
+      "component": "fc2"
+    },
+    "model.decoder.layers.11.self_attn.k_proj": {
+      "relative_error": 0.09823704958181564,
+      "absolute_error": 3.367854118347168,
+      "weight_norm": 34.28293228149414,
+      "max_error": 0.00844726711511612,
+      "num_params": 1048576,
+      "block_idx": 11,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.11.self_attn.v_proj": {
+      "relative_error": 0.09625494333396768,
+      "absolute_error": 2.708937168121338,
+      "weight_norm": 28.143356323242188,
+      "max_error": 0.006811525672674179,
+      "num_params": 1048576,
+      "block_idx": 11,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.11.self_attn.q_proj": {
+      "relative_error": 0.09571825346769003,
+      "absolute_error": 3.3722569942474365,
+      "weight_norm": 35.231075286865234,
+      "max_error": 0.008317045867443085,
+      "num_params": 1048576,
+      "block_idx": 11,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.11.self_attn.out_proj": {
+      "relative_error": 0.09833658476375015,
+      "absolute_error": 2.558952808380127,
+      "weight_norm": 26.022388458251953,
+      "max_error": 0.01033935695886612,
+      "num_params": 1048576,
+      "block_idx": 11,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.11.fc1": {
+      "relative_error": 0.09813544202448801,
+      "absolute_error": 6.010531902313232,
+      "weight_norm": 61.247310638427734,
+      "max_error": 0.008333325386047363,
+      "num_params": 4194304,
+      "block_idx": 11,
+      "component": "fc1"
+    },
+    "model.decoder.layers.11.fc2": {
+      "relative_error": 0.10496341635821611,
+      "absolute_error": 5.018721103668213,
+      "weight_norm": 47.814002990722656,
+      "max_error": 0.01147155836224556,
+      "num_params": 4194304,
+      "block_idx": 11,
+      "component": "fc2"
+    },
+    "model.decoder.layers.12.self_attn.k_proj": {
+      "relative_error": 0.09698383727584263,
+      "absolute_error": 3.3670318126678467,
+      "weight_norm": 34.71745300292969,
+      "max_error": 0.008333325386047363,
+      "num_params": 1048576,
+      "block_idx": 12,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.12.self_attn.v_proj": {
+      "relative_error": 0.09576902692321869,
+      "absolute_error": 2.8743896484375,
+      "weight_norm": 30.013771057128906,
+      "max_error": 0.007506309077143669,
+      "num_params": 1048576,
+      "block_idx": 12,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.12.self_attn.q_proj": {
+      "relative_error": 0.09635003536423985,
+      "absolute_error": 3.4198694229125977,
+      "weight_norm": 35.49422073364258,
+      "max_error": 0.00830078125,
+      "num_params": 1048576,
+      "block_idx": 12,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.12.self_attn.out_proj": {
+      "relative_error": 0.09798962221130772,
+      "absolute_error": 2.850964069366455,
+      "weight_norm": 29.09455108642578,
+      "max_error": 0.008455395698547363,
+      "num_params": 1048576,
+      "block_idx": 12,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.12.fc1": {
+      "relative_error": 0.09813752385853845,
+      "absolute_error": 6.054970741271973,
+      "weight_norm": 61.69883346557617,
+      "max_error": 0.008333325386047363,
+      "num_params": 4194304,
+      "block_idx": 12,
+      "component": "fc1"
+    },
+    "model.decoder.layers.12.fc2": {
+      "relative_error": 0.10421809408544623,
+      "absolute_error": 4.999228000640869,
+      "weight_norm": 47.96890640258789,
+      "max_error": 0.00849100947380066,
+      "num_params": 4194304,
+      "block_idx": 12,
+      "component": "fc2"
+    },
+    "model.decoder.layers.13.self_attn.k_proj": {
+      "relative_error": 0.09827361340803609,
+      "absolute_error": 3.3610191345214844,
+      "weight_norm": 34.200626373291016,
+      "max_error": 0.008341468870639801,
+      "num_params": 1048576,
+      "block_idx": 13,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.13.self_attn.v_proj": {
+      "relative_error": 0.09612458647335033,
+      "absolute_error": 2.8434083461761475,
+      "weight_norm": 29.580448150634766,
+      "max_error": 0.007727053016424179,
+      "num_params": 1048576,
+      "block_idx": 13,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.13.self_attn.q_proj": {
+      "relative_error": 0.09637631957449883,
+      "absolute_error": 3.3796770572662354,
+      "weight_norm": 35.0675048828125,
+      "max_error": 0.008365888148546219,
+      "num_params": 1048576,
+      "block_idx": 13,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.13.self_attn.out_proj": {
+      "relative_error": 0.09789365424000615,
+      "absolute_error": 2.807462692260742,
+      "weight_norm": 28.678699493408203,
+      "max_error": 0.008374035358428955,
+      "num_params": 1048576,
+      "block_idx": 13,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.13.fc1": {
+      "relative_error": 0.09843351807166507,
+      "absolute_error": 6.016753673553467,
+      "weight_norm": 61.12504959106445,
+      "max_error": 0.00830790400505066,
+      "num_params": 4194304,
+      "block_idx": 13,
+      "component": "fc1"
+    },
+    "model.decoder.layers.13.fc2": {
+      "relative_error": 0.10411859587586751,
+      "absolute_error": 4.9157938957214355,
+      "weight_norm": 47.213409423828125,
+      "max_error": 0.00987345352768898,
+      "num_params": 4194304,
+      "block_idx": 13,
+      "component": "fc2"
+    },
+    "model.decoder.layers.14.self_attn.k_proj": {
+      "relative_error": 0.09549366019914186,
+      "absolute_error": 3.3892264366149902,
+      "weight_norm": 35.49163818359375,
+      "max_error": 0.008333325386047363,
+      "num_params": 1048576,
+      "block_idx": 14,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.14.self_attn.v_proj": {
+      "relative_error": 0.09413671368001014,
+      "absolute_error": 2.9252991676330566,
+      "weight_norm": 31.075008392333984,
+      "max_error": 0.007336430251598358,
+      "num_params": 1048576,
+      "block_idx": 14,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.14.self_attn.q_proj": {
+      "relative_error": 0.09480942981884476,
+      "absolute_error": 3.440779685974121,
+      "weight_norm": 36.291534423828125,
+      "max_error": 0.00824737548828125,
+      "num_params": 1048576,
+      "block_idx": 14,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.14.self_attn.out_proj": {
+      "relative_error": 0.09634875777813985,
+      "absolute_error": 2.844578504562378,
+      "weight_norm": 29.52376937866211,
+      "max_error": 0.008575439453125,
+      "num_params": 1048576,
+      "block_idx": 14,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.14.fc1": {
+      "relative_error": 0.09858115150494101,
+      "absolute_error": 6.053584575653076,
+      "weight_norm": 61.40711975097656,
+      "max_error": 0.008333325386047363,
+      "num_params": 4194304,
+      "block_idx": 14,
+      "component": "fc1"
+    },
+    "model.decoder.layers.14.fc2": {
+      "relative_error": 0.10376299596401317,
+      "absolute_error": 4.854847431182861,
+      "weight_norm": 46.78784942626953,
+      "max_error": 0.012365728616714478,
+      "num_params": 4194304,
+      "block_idx": 14,
+      "component": "fc2"
+    },
+    "model.decoder.layers.15.self_attn.k_proj": {
+      "relative_error": 0.09583574263067297,
+      "absolute_error": 3.424243211746216,
+      "weight_norm": 35.7303352355957,
+      "max_error": 0.008333325386047363,
+      "num_params": 1048576,
+      "block_idx": 15,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.15.self_attn.v_proj": {
+      "relative_error": 0.09459793577481318,
+      "absolute_error": 2.8535444736480713,
+      "weight_norm": 30.164976119995117,
+      "max_error": 0.007569378241896629,
+      "num_params": 1048576,
+      "block_idx": 15,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.15.self_attn.q_proj": {
+      "relative_error": 0.09499421587352362,
+      "absolute_error": 3.4800379276275635,
+      "weight_norm": 36.63420867919922,
+      "max_error": 0.008312985301017761,
+      "num_params": 1048576,
+      "block_idx": 15,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.15.self_attn.out_proj": {
+      "relative_error": 0.09755833090716035,
+      "absolute_error": 2.7163164615631104,
+      "weight_norm": 27.842998504638672,
+      "max_error": 0.011572271585464478,
+      "num_params": 1048576,
+      "block_idx": 15,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.15.fc1": {
+      "relative_error": 0.09868786936918032,
+      "absolute_error": 6.072637557983398,
+      "weight_norm": 61.53377914428711,
+      "max_error": 0.00830891728401184,
+      "num_params": 4194304,
+      "block_idx": 15,
+      "component": "fc1"
+    },
+    "model.decoder.layers.15.fc2": {
+      "relative_error": 0.10374964270360468,
+      "absolute_error": 4.812911033630371,
+      "weight_norm": 46.38966369628906,
+      "max_error": 0.012483719736337662,
+      "num_params": 4194304,
+      "block_idx": 15,
+      "component": "fc2"
+    },
+    "model.decoder.layers.16.self_attn.k_proj": {
+      "relative_error": 0.09503117766199175,
+      "absolute_error": 3.474470853805542,
+      "weight_norm": 36.561378479003906,
+      "max_error": 0.00826822966337204,
+      "num_params": 1048576,
+      "block_idx": 16,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.16.self_attn.v_proj": {
+      "relative_error": 0.0948523747886157,
+      "absolute_error": 3.0100793838500977,
+      "weight_norm": 31.734359741210938,
+      "max_error": 0.007954917848110199,
+      "num_params": 1048576,
+      "block_idx": 16,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.16.self_attn.q_proj": {
+      "relative_error": 0.09517116616422458,
+      "absolute_error": 3.5581717491149902,
+      "weight_norm": 37.38707733154297,
+      "max_error": 0.008270263671875,
+      "num_params": 1048576,
+      "block_idx": 16,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.16.self_attn.out_proj": {
+      "relative_error": 0.09692192845387503,
+      "absolute_error": 2.8896400928497314,
+      "weight_norm": 29.81410026550293,
+      "max_error": 0.010302722454071045,
+      "num_params": 1048576,
+      "block_idx": 16,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.16.fc1": {
+      "relative_error": 0.09918970947283261,
+      "absolute_error": 6.076311111450195,
+      "weight_norm": 61.259490966796875,
+      "max_error": 0.008329257369041443,
+      "num_params": 4194304,
+      "block_idx": 16,
+      "component": "fc1"
+    },
+    "model.decoder.layers.16.fc2": {
+      "relative_error": 0.1036584438051625,
+      "absolute_error": 4.768718242645264,
+      "weight_norm": 46.004146575927734,
+      "max_error": 0.012463383376598358,
+      "num_params": 4194304,
+      "block_idx": 16,
+      "component": "fc2"
+    },
+    "model.decoder.layers.17.self_attn.k_proj": {
+      "relative_error": 0.09489057038217708,
+      "absolute_error": 3.4453601837158203,
+      "weight_norm": 36.308773040771484,
+      "max_error": 0.00829264521598816,
+      "num_params": 1048576,
+      "block_idx": 17,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.17.self_attn.v_proj": {
+      "relative_error": 0.09431497372358229,
+      "absolute_error": 2.969641923904419,
+      "weight_norm": 31.486431121826172,
+      "max_error": 0.007773842662572861,
+      "num_params": 1048576,
+      "block_idx": 17,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.17.self_attn.q_proj": {
+      "relative_error": 0.09536644667808594,
+      "absolute_error": 3.561288356781006,
+      "weight_norm": 37.34320068359375,
+      "max_error": 0.00826365314424038,
+      "num_params": 1048576,
+      "block_idx": 17,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.17.self_attn.out_proj": {
+      "relative_error": 0.09693761801509022,
+      "absolute_error": 2.8255372047424316,
+      "weight_norm": 29.147994995117188,
+      "max_error": 0.010815426707267761,
+      "num_params": 1048576,
+      "block_idx": 17,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.17.fc1": {
+      "relative_error": 0.09927099495946128,
+      "absolute_error": 6.077380657196045,
+      "weight_norm": 61.2201042175293,
+      "max_error": 0.00820872001349926,
+      "num_params": 4194304,
+      "block_idx": 17,
+      "component": "fc1"
+    },
+    "model.decoder.layers.17.fc2": {
+      "relative_error": 0.10341911864240332,
+      "absolute_error": 4.692177772521973,
+      "weight_norm": 45.370506286621094,
+      "max_error": 0.012524411082267761,
+      "num_params": 4194304,
+      "block_idx": 17,
+      "component": "fc2"
+    },
+    "model.decoder.layers.18.self_attn.k_proj": {
+      "relative_error": 0.09487952500101947,
+      "absolute_error": 3.461493492126465,
+      "weight_norm": 36.48303985595703,
+      "max_error": 0.00827077403664589,
+      "num_params": 1048576,
+      "block_idx": 18,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.18.self_attn.v_proj": {
+      "relative_error": 0.09395575615856587,
+      "absolute_error": 2.983571767807007,
+      "weight_norm": 31.75507164001465,
+      "max_error": 0.007489018142223358,
+      "num_params": 1048576,
+      "block_idx": 18,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.18.self_attn.q_proj": {
+      "relative_error": 0.09592594021594174,
+      "absolute_error": 3.620584726333618,
+      "weight_norm": 37.7435417175293,
+      "max_error": 0.008333325386047363,
+      "num_params": 1048576,
+      "block_idx": 18,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.18.self_attn.out_proj": {
+      "relative_error": 0.09589084709569037,
+      "absolute_error": 2.775371789932251,
+      "weight_norm": 28.943031311035156,
+      "max_error": 0.009936518967151642,
+      "num_params": 1048576,
+      "block_idx": 18,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.18.fc1": {
+      "relative_error": 0.09959201719165953,
+      "absolute_error": 6.05398416519165,
+      "weight_norm": 60.787845611572266,
+      "max_error": 0.00831705890595913,
+      "num_params": 4194304,
+      "block_idx": 18,
+      "component": "fc1"
+    },
+    "model.decoder.layers.18.fc2": {
+      "relative_error": 0.10398829986773453,
+      "absolute_error": 4.656778812408447,
+      "weight_norm": 44.78175735473633,
+      "max_error": 0.01043701171875,
+      "num_params": 4194304,
+      "block_idx": 18,
+      "component": "fc2"
+    },
+    "model.decoder.layers.19.self_attn.k_proj": {
+      "relative_error": 0.09549858538105414,
+      "absolute_error": 3.532970428466797,
+      "weight_norm": 36.99500274658203,
+      "max_error": 0.00836181640625,
+      "num_params": 1048576,
+      "block_idx": 19,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.19.self_attn.v_proj": {
+      "relative_error": 0.09568267651587942,
+      "absolute_error": 2.8181521892547607,
+      "weight_norm": 29.453107833862305,
+      "max_error": 0.007393392734229565,
+      "num_params": 1048576,
+      "block_idx": 19,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.19.self_attn.q_proj": {
+      "relative_error": 0.09622887455866307,
+      "absolute_error": 3.6673099994659424,
+      "weight_norm": 38.110286712646484,
+      "max_error": 0.00836181640625,
+      "num_params": 1048576,
+      "block_idx": 19,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.19.self_attn.out_proj": {
+      "relative_error": 0.0986354138518544,
+      "absolute_error": 2.564849615097046,
+      "weight_norm": 26.003334045410156,
+      "max_error": 0.009611010551452637,
+      "num_params": 1048576,
+      "block_idx": 19,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.19.fc1": {
+      "relative_error": 0.09958386536857979,
+      "absolute_error": 6.002206802368164,
+      "weight_norm": 60.272884368896484,
+      "max_error": 0.008331298828125,
+      "num_params": 4194304,
+      "block_idx": 19,
+      "component": "fc1"
+    },
+    "model.decoder.layers.19.fc2": {
+      "relative_error": 0.10449099928177268,
+      "absolute_error": 4.669598579406738,
+      "weight_norm": 44.689002990722656,
+      "max_error": 0.01007080078125,
+      "num_params": 4194304,
+      "block_idx": 19,
+      "component": "fc2"
+    },
+    "model.decoder.layers.20.self_attn.k_proj": {
+      "relative_error": 0.10370259337590036,
+      "absolute_error": 3.5765483379364014,
+      "weight_norm": 34.4885139465332,
+      "max_error": 0.00870361179113388,
+      "num_params": 1048576,
+      "block_idx": 20,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.20.self_attn.v_proj": {
+      "relative_error": 0.09594048139591732,
+      "absolute_error": 2.710622549057007,
+      "weight_norm": 28.2531681060791,
+      "max_error": 0.00750732421875,
+      "num_params": 1048576,
+      "block_idx": 20,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.20.self_attn.q_proj": {
+      "relative_error": 0.09828792818031326,
+      "absolute_error": 3.6804919242858887,
+      "weight_norm": 37.446022033691406,
+      "max_error": 0.008406579494476318,
+      "num_params": 1048576,
+      "block_idx": 20,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.20.self_attn.out_proj": {
+      "relative_error": 0.10004216008873136,
+      "absolute_error": 2.480797052383423,
+      "weight_norm": 24.797515869140625,
+      "max_error": 0.00861205905675888,
+      "num_params": 1048576,
+      "block_idx": 20,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.20.fc1": {
+      "relative_error": 0.09932735772941788,
+      "absolute_error": 5.9994964599609375,
+      "weight_norm": 60.401248931884766,
+      "max_error": 0.00834960862994194,
+      "num_params": 4194304,
+      "block_idx": 20,
+      "component": "fc1"
+    },
+    "model.decoder.layers.20.fc2": {
+      "relative_error": 0.10556740129410644,
+      "absolute_error": 4.867943286895752,
+      "weight_norm": 46.1121826171875,
+      "max_error": 0.011983245611190796,
+      "num_params": 4194304,
+      "block_idx": 20,
+      "component": "fc2"
+    },
+    "model.decoder.layers.21.self_attn.k_proj": {
+      "relative_error": 0.10583208437723694,
+      "absolute_error": 3.609556198120117,
+      "weight_norm": 34.1064453125,
+      "max_error": 0.00921224057674408,
+      "num_params": 1048576,
+      "block_idx": 21,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.21.self_attn.v_proj": {
+      "relative_error": 0.09582279232096527,
+      "absolute_error": 2.692122459411621,
+      "weight_norm": 28.094802856445312,
+      "max_error": 0.00737355649471283,
+      "num_params": 1048576,
+      "block_idx": 21,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.21.self_attn.q_proj": {
+      "relative_error": 0.0974927657628343,
+      "absolute_error": 3.7797231674194336,
+      "weight_norm": 38.76926803588867,
+      "max_error": 0.00850626826286316,
+      "num_params": 1048576,
+      "block_idx": 21,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.21.self_attn.out_proj": {
+      "relative_error": 0.09762495770165139,
+      "absolute_error": 2.3331539630889893,
+      "weight_norm": 23.899154663085938,
+      "max_error": 0.008520502597093582,
+      "num_params": 1048576,
+      "block_idx": 21,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.21.fc1": {
+      "relative_error": 0.09909663378556545,
+      "absolute_error": 6.019165992736816,
+      "weight_norm": 60.7403678894043,
+      "max_error": 0.008471682667732239,
+      "num_params": 4194304,
+      "block_idx": 21,
+      "component": "fc1"
+    },
+    "model.decoder.layers.21.fc2": {
+      "relative_error": 0.10900530950302403,
+      "absolute_error": 5.15996789932251,
+      "weight_norm": 47.336849212646484,
+      "max_error": 0.012453202158212662,
+      "num_params": 4194304,
+      "block_idx": 21,
+      "component": "fc2"
+    },
+    "model.decoder.layers.22.self_attn.k_proj": {
+      "relative_error": 0.11330500749435533,
+      "absolute_error": 4.045494556427002,
+      "weight_norm": 35.704463958740234,
+      "max_error": 0.00915578380227089,
+      "num_params": 1048576,
+      "block_idx": 22,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.22.self_attn.v_proj": {
+      "relative_error": 0.09663148640206805,
+      "absolute_error": 2.777498722076416,
+      "weight_norm": 28.743206024169922,
+      "max_error": 0.007965087890625,
+      "num_params": 1048576,
+      "block_idx": 22,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.22.self_attn.q_proj": {
+      "relative_error": 0.09692542028933158,
+      "absolute_error": 4.1764302253723145,
+      "weight_norm": 43.089111328125,
+      "max_error": 0.00861358642578125,
+      "num_params": 1048576,
+      "block_idx": 22,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.22.self_attn.out_proj": {
+      "relative_error": 0.10141658149015406,
+      "absolute_error": 2.6775217056274414,
+      "weight_norm": 26.401222229003906,
+      "max_error": 0.008612066507339478,
+      "num_params": 1048576,
+      "block_idx": 22,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.22.fc1": {
+      "relative_error": 0.10004734100396974,
+      "absolute_error": 5.773205280303955,
+      "weight_norm": 57.704734802246094,
+      "max_error": 0.00838470458984375,
+      "num_params": 4194304,
+      "block_idx": 22,
+      "component": "fc1"
+    },
+    "model.decoder.layers.22.fc2": {
+      "relative_error": 0.10925928242975846,
+      "absolute_error": 4.78014612197876,
+      "weight_norm": 43.75048065185547,
+      "max_error": 0.00847981870174408,
+      "num_params": 4194304,
+      "block_idx": 22,
+      "component": "fc2"
+    },
+    "model.decoder.layers.23.self_attn.k_proj": {
+      "relative_error": 0.10320141996129176,
+      "absolute_error": 3.66483736038208,
+      "weight_norm": 35.51150131225586,
+      "max_error": 0.00847066380083561,
+      "num_params": 1048576,
+      "block_idx": 23,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.23.self_attn.v_proj": {
+      "relative_error": 0.09615163527400104,
+      "absolute_error": 3.2023870944976807,
+      "weight_norm": 33.30559158325195,
+      "max_error": 0.008251965045928955,
+      "num_params": 1048576,
+      "block_idx": 23,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.23.self_attn.q_proj": {
+      "relative_error": 0.09864171012327157,
+      "absolute_error": 3.732004404067993,
+      "weight_norm": 37.83393859863281,
+      "max_error": 0.00862935557961464,
+      "num_params": 1048576,
+      "block_idx": 23,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.23.self_attn.out_proj": {
+      "relative_error": 0.0994288684172255,
+      "absolute_error": 3.4008872509002686,
+      "weight_norm": 34.2042236328125,
+      "max_error": 0.016666650772094727,
+      "num_params": 1048576,
+      "block_idx": 23,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.23.fc1": {
+      "relative_error": 0.09944064345821806,
+      "absolute_error": 5.435626983642578,
+      "weight_norm": 54.662025451660156,
+      "max_error": 0.01194000244140625,
+      "num_params": 4194304,
+      "block_idx": 23,
+      "component": "fc1"
+    },
+    "model.decoder.layers.23.fc2": {
+      "relative_error": 0.11243959967116054,
+      "absolute_error": 4.393064022064209,
+      "weight_norm": 39.0704345703125,
+      "max_error": 0.012508135288953781,
+      "num_params": 4194304,
+      "block_idx": 23,
+      "component": "fc2"
+    },
+    "lm_head": {
+      "relative_error": 0.09411290069675055,
+      "absolute_error": 24.452899932861328,
+      "weight_norm": 259.8251647949219,
+      "max_error": 0.01425883173942566,
+      "num_params": 25739264,
+      "block_idx": null,
+      "component": "lm_head"
+    }
+  },
+  "W3_g128": {
+    "model.decoder.project_out": {
+      "relative_error": 0.13880489595775927,
+      "absolute_error": 7.7189154624938965,
+      "weight_norm": 55.60982131958008,
+      "max_error": 0.018781393766403198,
+      "num_params": 524288,
+      "block_idx": null,
+      "component": "project_out"
+    },
+    "model.decoder.project_in": {
+      "relative_error": 0.18191250662091607,
+      "absolute_error": 6.740621566772461,
+      "weight_norm": 37.054195404052734,
+      "max_error": 0.0186135433614254,
+      "num_params": 524288,
+      "block_idx": null,
+      "component": "project_in"
+    },
+    "model.decoder.layers.0.self_attn.k_proj": {
+      "relative_error": 0.12609471602369043,
+      "absolute_error": 10.03688907623291,
+      "weight_norm": 79.59801483154297,
+      "max_error": 0.01788330078125,
+      "num_params": 1048576,
+      "block_idx": 0,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.0.self_attn.v_proj": {
+      "relative_error": 0.21711722156079968,
+      "absolute_error": 4.136449813842773,
+      "weight_norm": 19.05168914794922,
+      "max_error": 0.0111683439463377,
+      "num_params": 1048576,
+      "block_idx": 0,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.0.self_attn.q_proj": {
+      "relative_error": 0.15458964813622592,
+      "absolute_error": 10.530179023742676,
+      "weight_norm": 68.11697387695312,
+      "max_error": 0.017996661365032196,
+      "num_params": 1048576,
+      "block_idx": 0,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.0.self_attn.out_proj": {
+      "relative_error": 0.24497427397908936,
+      "absolute_error": 2.9267208576202393,
+      "weight_norm": 11.947053909301758,
+      "max_error": 0.0183628648519516,
+      "num_params": 1048576,
+      "block_idx": 0,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.0.fc1": {
+      "relative_error": 0.205624479100203,
+      "absolute_error": 13.42462158203125,
+      "weight_norm": 65.28707885742188,
+      "max_error": 0.0170070119202137,
+      "num_params": 4194304,
+      "block_idx": 0,
+      "component": "fc1"
+    },
+    "model.decoder.layers.0.fc2": {
+      "relative_error": 0.20354457060388045,
+      "absolute_error": 11.399892807006836,
+      "weight_norm": 56.00686264038086,
+      "max_error": 0.0181971937417984,
+      "num_params": 4194304,
+      "block_idx": 0,
+      "component": "fc2"
+    },
+    "model.decoder.layers.1.self_attn.k_proj": {
+      "relative_error": 0.21225380013408668,
+      "absolute_error": 7.0034661293029785,
+      "weight_norm": 32.9957160949707,
+      "max_error": 0.0178985595703125,
+      "num_params": 1048576,
+      "block_idx": 1,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.1.self_attn.v_proj": {
+      "relative_error": 0.2157809486162676,
+      "absolute_error": 4.979957580566406,
+      "weight_norm": 23.078763961791992,
+      "max_error": 0.0122310109436512,
+      "num_params": 1048576,
+      "block_idx": 1,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.1.self_attn.q_proj": {
+      "relative_error": 0.1988969325452446,
+      "absolute_error": 6.785967826843262,
+      "weight_norm": 34.118011474609375,
+      "max_error": 0.0178680419921875,
+      "num_params": 1048576,
+      "block_idx": 1,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.1.self_attn.out_proj": {
+      "relative_error": 0.22072002610148192,
+      "absolute_error": 4.007726669311523,
+      "weight_norm": 18.157512664794922,
+      "max_error": 0.018022805452346802,
+      "num_params": 1048576,
+      "block_idx": 1,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.1.fc1": {
+      "relative_error": 0.20501796383720763,
+      "absolute_error": 13.651285171508789,
+      "weight_norm": 66.58580017089844,
+      "max_error": 0.017857134342193604,
+      "num_params": 4194304,
+      "block_idx": 1,
+      "component": "fc1"
+    },
+    "model.decoder.layers.1.fc2": {
+      "relative_error": 0.20545202786991879,
+      "absolute_error": 11.368301391601562,
+      "weight_norm": 55.3331184387207,
+      "max_error": 0.026733405888080597,
+      "num_params": 4194304,
+      "block_idx": 1,
+      "component": "fc2"
+    },
+    "model.decoder.layers.2.self_attn.k_proj": {
+      "relative_error": 0.20029148472439046,
+      "absolute_error": 7.598319053649902,
+      "weight_norm": 37.93630599975586,
+      "max_error": 0.0178440622985363,
+      "num_params": 1048576,
+      "block_idx": 2,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.2.self_attn.v_proj": {
+      "relative_error": 0.2103620539759265,
+      "absolute_error": 5.557024002075195,
+      "weight_norm": 26.416475296020508,
+      "max_error": 0.0142604298889637,
+      "num_params": 1048576,
+      "block_idx": 2,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.2.self_attn.q_proj": {
+      "relative_error": 0.1976201714050774,
+      "absolute_error": 7.656961441040039,
+      "weight_norm": 38.745849609375,
+      "max_error": 0.017857134342193604,
+      "num_params": 1048576,
+      "block_idx": 2,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.2.self_attn.out_proj": {
+      "relative_error": 0.21726953691555734,
+      "absolute_error": 4.383573532104492,
+      "weight_norm": 20.175739288330078,
+      "max_error": 0.0184282548725605,
+      "num_params": 1048576,
+      "block_idx": 2,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.2.fc1": {
+      "relative_error": 0.2055513723760699,
+      "absolute_error": 13.668909072875977,
+      "weight_norm": 66.49874877929688,
+      "max_error": 0.017830990254878998,
+      "num_params": 4194304,
+      "block_idx": 2,
+      "component": "fc1"
+    },
+    "model.decoder.layers.2.fc2": {
+      "relative_error": 0.20860268401060703,
+      "absolute_error": 11.103184700012207,
+      "weight_norm": 53.226470947265625,
+      "max_error": 0.0263889878988266,
+      "num_params": 4194304,
+      "block_idx": 2,
+      "component": "fc2"
+    },
+    "model.decoder.layers.3.self_attn.k_proj": {
+      "relative_error": 0.19936834711915175,
+      "absolute_error": 7.710677146911621,
+      "weight_norm": 38.675533294677734,
+      "max_error": 0.017857134342193604,
+      "num_params": 1048576,
+      "block_idx": 3,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.3.self_attn.v_proj": {
+      "relative_error": 0.20656581077842562,
+      "absolute_error": 5.829740524291992,
+      "weight_norm": 28.22219467163086,
+      "max_error": 0.01483154296875,
+      "num_params": 1048576,
+      "block_idx": 3,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.3.self_attn.q_proj": {
+      "relative_error": 0.19946992876865993,
+      "absolute_error": 7.9174299240112305,
+      "weight_norm": 39.69234848022461,
+      "max_error": 0.0178004652261734,
+      "num_params": 1048576,
+      "block_idx": 3,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.3.self_attn.out_proj": {
+      "relative_error": 0.21247386416488936,
+      "absolute_error": 4.642490386962891,
+      "weight_norm": 21.849700927734375,
+      "max_error": 0.022347591817378998,
+      "num_params": 1048576,
+      "block_idx": 3,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.3.fc1": {
+      "relative_error": 0.20660365041414253,
+      "absolute_error": 13.636433601379395,
+      "weight_norm": 66.00286865234375,
+      "max_error": 0.0177590511739254,
+      "num_params": 4194304,
+      "block_idx": 3,
+      "component": "fc1"
+    },
+    "model.decoder.layers.3.fc2": {
+      "relative_error": 0.21080846578829093,
+      "absolute_error": 11.045015335083008,
+      "weight_norm": 52.39360427856445,
+      "max_error": 0.0266571044921875,
+      "num_params": 4194304,
+      "block_idx": 3,
+      "component": "fc2"
+    },
+    "model.decoder.layers.4.self_attn.k_proj": {
+      "relative_error": 0.20040191974184535,
+      "absolute_error": 7.766653060913086,
+      "weight_norm": 38.7553825378418,
+      "max_error": 0.017974853515625,
+      "num_params": 1048576,
+      "block_idx": 4,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.4.self_attn.v_proj": {
+      "relative_error": 0.20715670178839035,
+      "absolute_error": 5.630446910858154,
+      "weight_norm": 27.179651260375977,
+      "max_error": 0.01479339599609375,
+      "num_params": 1048576,
+      "block_idx": 4,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.4.self_attn.q_proj": {
+      "relative_error": 0.19883104233876112,
+      "absolute_error": 7.909600257873535,
+      "weight_norm": 39.78050994873047,
+      "max_error": 0.0178658626973629,
+      "num_params": 1048576,
+      "block_idx": 4,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.4.self_attn.out_proj": {
+      "relative_error": 0.21329082838337812,
+      "absolute_error": 4.633474826812744,
+      "weight_norm": 21.72374153137207,
+      "max_error": 0.0184762105345726,
+      "num_params": 1048576,
+      "block_idx": 4,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.4.fc1": {
+      "relative_error": 0.2073352238378983,
+      "absolute_error": 13.635354995727539,
+      "weight_norm": 65.76477813720703,
+      "max_error": 0.017608642578125,
+      "num_params": 4194304,
+      "block_idx": 4,
+      "component": "fc1"
+    },
+    "model.decoder.layers.4.fc2": {
+      "relative_error": 0.2109884675921316,
+      "absolute_error": 10.976852416992188,
+      "weight_norm": 52.025840759277344,
+      "max_error": 0.0267159566283226,
+      "num_params": 4194304,
+      "block_idx": 4,
+      "component": "fc2"
+    },
+    "model.decoder.layers.5.self_attn.k_proj": {
+      "relative_error": 0.2053277566349462,
+      "absolute_error": 6.942678451538086,
+      "weight_norm": 33.81266403198242,
+      "max_error": 0.0179595947265625,
+      "num_params": 1048576,
+      "block_idx": 5,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.5.self_attn.v_proj": {
+      "relative_error": 0.20735804804568608,
+      "absolute_error": 5.501136779785156,
+      "weight_norm": 26.529651641845703,
+      "max_error": 0.014966696500778198,
+      "num_params": 1048576,
+      "block_idx": 5,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.5.self_attn.q_proj": {
+      "relative_error": 0.20431348044086542,
+      "absolute_error": 7.126013278961182,
+      "weight_norm": 34.87784194946289,
+      "max_error": 0.017892010509967804,
+      "num_params": 1048576,
+      "block_idx": 5,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.5.self_attn.out_proj": {
+      "relative_error": 0.21331665178083992,
+      "absolute_error": 4.344981670379639,
+      "weight_norm": 20.368694305419922,
+      "max_error": 0.023603171110153198,
+      "num_params": 1048576,
+      "block_idx": 5,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.5.fc1": {
+      "relative_error": 0.2075462381697738,
+      "absolute_error": 13.681273460388184,
+      "weight_norm": 65.91915893554688,
+      "max_error": 0.0178070068359375,
+      "num_params": 4194304,
+      "block_idx": 5,
+      "component": "fc1"
+    },
+    "model.decoder.layers.5.fc2": {
+      "relative_error": 0.21150831111608379,
+      "absolute_error": 11.278518676757812,
+      "weight_norm": 53.32423400878906,
+      "max_error": 0.0266876220703125,
+      "num_params": 4194304,
+      "block_idx": 5,
+      "component": "fc2"
+    },
+    "model.decoder.layers.6.self_attn.k_proj": {
+      "relative_error": 0.22029436603835428,
+      "absolute_error": 7.496763229370117,
+      "weight_norm": 34.030662536621094,
+      "max_error": 0.0181841179728508,
+      "num_params": 1048576,
+      "block_idx": 6,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.6.self_attn.v_proj": {
+      "relative_error": 0.21041283174784917,
+      "absolute_error": 5.162379264831543,
+      "weight_norm": 24.534526824951172,
+      "max_error": 0.0149688720703125,
+      "num_params": 1048576,
+      "block_idx": 6,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.6.self_attn.q_proj": {
+      "relative_error": 0.20478655079984373,
+      "absolute_error": 7.380205154418945,
+      "weight_norm": 36.03852462768555,
+      "max_error": 0.017974853515625,
+      "num_params": 1048576,
+      "block_idx": 6,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.6.self_attn.out_proj": {
+      "relative_error": 0.21479306740809945,
+      "absolute_error": 4.136971473693848,
+      "weight_norm": 19.260265350341797,
+      "max_error": 0.0187225341796875,
+      "num_params": 1048576,
+      "block_idx": 6,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.6.fc1": {
+      "relative_error": 0.2073585689039952,
+      "absolute_error": 13.778196334838867,
+      "weight_norm": 66.44623565673828,
+      "max_error": 0.0179312601685524,
+      "num_params": 4194304,
+      "block_idx": 6,
+      "component": "fc1"
+    },
+    "model.decoder.layers.6.fc2": {
+      "relative_error": 0.2133061793409011,
+      "absolute_error": 11.628833770751953,
+      "weight_norm": 54.51709747314453,
+      "max_error": 0.0269252210855484,
+      "num_params": 4194304,
+      "block_idx": 6,
+      "component": "fc2"
+    },
+    "model.decoder.layers.7.self_attn.k_proj": {
+      "relative_error": 0.217181919239536,
+      "absolute_error": 7.680147647857666,
+      "weight_norm": 35.36273956298828,
+      "max_error": 0.0182952880859375,
+      "num_params": 1048576,
+      "block_idx": 7,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.7.self_attn.v_proj": {
+      "relative_error": 0.2096281503565201,
+      "absolute_error": 5.340146064758301,
+      "weight_norm": 25.474374771118164,
+      "max_error": 0.01395416259765625,
+      "num_params": 1048576,
+      "block_idx": 7,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.7.self_attn.q_proj": {
+      "relative_error": 0.20264082722136023,
+      "absolute_error": 7.571336269378662,
+      "weight_norm": 37.36333084106445,
+      "max_error": 0.017979204654693604,
+      "num_params": 1048576,
+      "block_idx": 7,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.7.self_attn.out_proj": {
+      "relative_error": 0.2160004020408782,
+      "absolute_error": 4.469923496246338,
+      "weight_norm": 20.69405174255371,
+      "max_error": 0.018275678157806396,
+      "num_params": 1048576,
+      "block_idx": 7,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.7.fc1": {
+      "relative_error": 0.20719835426897273,
+      "absolute_error": 13.886208534240723,
+      "weight_norm": 67.01891326904297,
+      "max_error": 0.0182037353515625,
+      "num_params": 4194304,
+      "block_idx": 7,
+      "component": "fc1"
+    },
+    "model.decoder.layers.7.fc2": {
+      "relative_error": 0.21685535779161916,
+      "absolute_error": 12.122573852539062,
+      "weight_norm": 55.90165710449219,
+      "max_error": 0.0276838019490242,
+      "num_params": 4194304,
+      "block_idx": 7,
+      "component": "fc2"
+    },
+    "model.decoder.layers.8.self_attn.k_proj": {
+      "relative_error": 0.21775679268028808,
+      "absolute_error": 8.196328163146973,
+      "weight_norm": 37.639827728271484,
+      "max_error": 0.018511086702346802,
+      "num_params": 1048576,
+      "block_idx": 8,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.8.self_attn.v_proj": {
+      "relative_error": 0.21054374246669963,
+      "absolute_error": 5.3510589599609375,
+      "weight_norm": 25.41542625427246,
+      "max_error": 0.0152130126953125,
+      "num_params": 1048576,
+      "block_idx": 8,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.8.self_attn.q_proj": {
+      "relative_error": 0.20317522607342042,
+      "absolute_error": 8.0748929977417,
+      "weight_norm": 39.743492126464844,
+      "max_error": 0.0181732177734375,
+      "num_params": 1048576,
+      "block_idx": 8,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.8.self_attn.out_proj": {
+      "relative_error": 0.21399910840729958,
+      "absolute_error": 4.533133029937744,
+      "weight_norm": 21.182952880859375,
+      "max_error": 0.0185546875,
+      "num_params": 1048576,
+      "block_idx": 8,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.8.fc1": {
+      "relative_error": 0.20886277376336884,
+      "absolute_error": 13.361143112182617,
+      "weight_norm": 63.970916748046875,
+      "max_error": 0.0179160013794899,
+      "num_params": 4194304,
+      "block_idx": 8,
+      "component": "fc1"
+    },
+    "model.decoder.layers.8.fc2": {
+      "relative_error": 0.22168679645857936,
+      "absolute_error": 11.317280769348145,
+      "weight_norm": 51.05076599121094,
+      "max_error": 0.026698529720306396,
+      "num_params": 4194304,
+      "block_idx": 8,
+      "component": "fc2"
+    },
+    "model.decoder.layers.9.self_attn.k_proj": {
+      "relative_error": 0.20527372711003233,
+      "absolute_error": 7.982644081115723,
+      "weight_norm": 38.88780212402344,
+      "max_error": 0.0187290757894516,
+      "num_params": 1048576,
+      "block_idx": 9,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.9.self_attn.v_proj": {
+      "relative_error": 0.2082805078380024,
+      "absolute_error": 5.302437782287598,
+      "weight_norm": 25.45815658569336,
+      "max_error": 0.01396942138671875,
+      "num_params": 1048576,
+      "block_idx": 9,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.9.self_attn.q_proj": {
+      "relative_error": 0.19225960325085648,
+      "absolute_error": 8.096000671386719,
+      "weight_norm": 42.10973358154297,
+      "max_error": 0.0189884752035141,
+      "num_params": 1048576,
+      "block_idx": 9,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.9.self_attn.out_proj": {
+      "relative_error": 0.2149451106089302,
+      "absolute_error": 4.753383159637451,
+      "weight_norm": 22.114404678344727,
+      "max_error": 0.0200456902384758,
+      "num_params": 1048576,
+      "block_idx": 9,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.9.fc1": {
+      "relative_error": 0.20992226124402752,
+      "absolute_error": 12.894633293151855,
+      "weight_norm": 61.42575454711914,
+      "max_error": 0.0179792121052742,
+      "num_params": 4194304,
+      "block_idx": 9,
+      "component": "fc1"
+    },
+    "model.decoder.layers.9.fc2": {
+      "relative_error": 0.22556196715918747,
+      "absolute_error": 10.672048568725586,
+      "weight_norm": 47.31315612792969,
+      "max_error": 0.0258331298828125,
+      "num_params": 4194304,
+      "block_idx": 9,
+      "component": "fc2"
+    },
+    "model.decoder.layers.10.self_attn.k_proj": {
+      "relative_error": 0.2082489555808883,
+      "absolute_error": 7.617425441741943,
+      "weight_norm": 36.57845687866211,
+      "max_error": 0.0179094560444355,
+      "num_params": 1048576,
+      "block_idx": 10,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.10.self_attn.v_proj": {
+      "relative_error": 0.20756698667901868,
+      "absolute_error": 5.540236949920654,
+      "weight_norm": 26.691320419311523,
+      "max_error": 0.014862060546875,
+      "num_params": 1048576,
+      "block_idx": 10,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.10.self_attn.q_proj": {
+      "relative_error": 0.20537280579816225,
+      "absolute_error": 7.749277591705322,
+      "weight_norm": 37.73273468017578,
+      "max_error": 0.0181732177734375,
+      "num_params": 1048576,
+      "block_idx": 10,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.10.self_attn.out_proj": {
+      "relative_error": 0.21420917871570436,
+      "absolute_error": 5.413440704345703,
+      "weight_norm": 25.27174949645996,
+      "max_error": 0.0184762105345726,
+      "num_params": 1048576,
+      "block_idx": 10,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.10.fc1": {
+      "relative_error": 0.20990067329242978,
+      "absolute_error": 13.001267433166504,
+      "weight_norm": 61.940093994140625,
+      "max_error": 0.0178549662232399,
+      "num_params": 4194304,
+      "block_idx": 10,
+      "component": "fc1"
+    },
+    "model.decoder.layers.10.fc2": {
+      "relative_error": 0.22310857533241654,
+      "absolute_error": 10.803512573242188,
+      "weight_norm": 48.42266845703125,
+      "max_error": 0.0266745463013649,
+      "num_params": 4194304,
+      "block_idx": 10,
+      "component": "fc2"
+    },
+    "model.decoder.layers.11.self_attn.k_proj": {
+      "relative_error": 0.21091368539117053,
+      "absolute_error": 7.230739593505859,
+      "weight_norm": 34.28293228149414,
+      "max_error": 0.018055509775877,
+      "num_params": 1048576,
+      "block_idx": 11,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.11.self_attn.v_proj": {
+      "relative_error": 0.20615783264286602,
+      "absolute_error": 5.801973342895508,
+      "weight_norm": 28.143356323242188,
+      "max_error": 0.0146571584045887,
+      "num_params": 1048576,
+      "block_idx": 11,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.11.self_attn.q_proj": {
+      "relative_error": 0.20599043756154842,
+      "absolute_error": 7.257264614105225,
+      "weight_norm": 35.231075286865234,
+      "max_error": 0.017822265625,
+      "num_params": 1048576,
+      "block_idx": 11,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.11.self_attn.out_proj": {
+      "relative_error": 0.21058822524819276,
+      "absolute_error": 5.480008602142334,
+      "weight_norm": 26.022388458251953,
+      "max_error": 0.0224173404276371,
+      "num_params": 1048576,
+      "block_idx": 11,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.11.fc1": {
+      "relative_error": 0.21035547377039124,
+      "absolute_error": 12.883707046508789,
+      "weight_norm": 61.247310638427734,
+      "max_error": 0.017857134342193604,
+      "num_params": 4194304,
+      "block_idx": 11,
+      "component": "fc1"
+    },
+    "model.decoder.layers.11.fc2": {
+      "relative_error": 0.22435317533197693,
+      "absolute_error": 10.72722339630127,
+      "weight_norm": 47.814002990722656,
+      "max_error": 0.0241197869181633,
+      "num_params": 4194304,
+      "block_idx": 11,
+      "component": "fc2"
+    },
+    "model.decoder.layers.12.self_attn.k_proj": {
+      "relative_error": 0.2082334172657602,
+      "absolute_error": 7.229333877563477,
+      "weight_norm": 34.71745300292969,
+      "max_error": 0.017857134342193604,
+      "num_params": 1048576,
+      "block_idx": 12,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.12.self_attn.v_proj": {
+      "relative_error": 0.20549622009855198,
+      "absolute_error": 6.1677165031433105,
+      "weight_norm": 30.013771057128906,
+      "max_error": 0.0160980224609375,
+      "num_params": 1048576,
+      "block_idx": 12,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.12.self_attn.q_proj": {
+      "relative_error": 0.20713692651062696,
+      "absolute_error": 7.352163791656494,
+      "weight_norm": 35.49422073364258,
+      "max_error": 0.017822265625,
+      "num_params": 1048576,
+      "block_idx": 12,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.12.self_attn.out_proj": {
+      "relative_error": 0.2098195192266593,
+      "absolute_error": 6.104604721069336,
+      "weight_norm": 29.09455108642578,
+      "max_error": 0.0181187242269516,
+      "num_params": 1048576,
+      "block_idx": 12,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.12.fc1": {
+      "relative_error": 0.21048319340590216,
+      "absolute_error": 12.986567497253418,
+      "weight_norm": 61.69883346557617,
+      "max_error": 0.017857134342193604,
+      "num_params": 4194304,
+      "block_idx": 12,
+      "component": "fc1"
+    },
+    "model.decoder.layers.12.fc2": {
+      "relative_error": 0.22279113296865047,
+      "absolute_error": 10.687047004699707,
+      "weight_norm": 47.96890640258789,
+      "max_error": 0.017961770296096802,
+      "num_params": 4194304,
+      "block_idx": 12,
+      "component": "fc2"
+    },
+    "model.decoder.layers.13.self_attn.k_proj": {
+      "relative_error": 0.21091143215947283,
+      "absolute_error": 7.213303089141846,
+      "weight_norm": 34.200626373291016,
+      "max_error": 0.0178963802754879,
+      "num_params": 1048576,
+      "block_idx": 13,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.13.self_attn.v_proj": {
+      "relative_error": 0.20606013770100526,
+      "absolute_error": 6.095351219177246,
+      "weight_norm": 29.580448150634766,
+      "max_error": 0.0163508839905262,
+      "num_params": 1048576,
+      "block_idx": 13,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.13.self_attn.q_proj": {
+      "relative_error": 0.2068489185374191,
+      "absolute_error": 7.25367546081543,
+      "weight_norm": 35.0675048828125,
+      "max_error": 0.0178658589720726,
+      "num_params": 1048576,
+      "block_idx": 13,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.13.self_attn.out_proj": {
+      "relative_error": 0.20985336226675652,
+      "absolute_error": 6.018321514129639,
+      "weight_norm": 28.678699493408203,
+      "max_error": 0.017909452319145203,
+      "num_params": 1048576,
+      "block_idx": 13,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.13.fc1": {
+      "relative_error": 0.21095690940187156,
+      "absolute_error": 12.89475154876709,
+      "weight_norm": 61.12504959106445,
+      "max_error": 0.017822265625,
+      "num_params": 4194304,
+      "block_idx": 13,
+      "component": "fc1"
+    },
+    "model.decoder.layers.13.fc2": {
+      "relative_error": 0.2226345737058437,
+      "absolute_error": 10.511337280273438,
+      "weight_norm": 47.213409423828125,
+      "max_error": 0.0213884599506855,
+      "num_params": 4194304,
+      "block_idx": 13,
+      "component": "fc2"
+    },
+    "model.decoder.layers.14.self_attn.k_proj": {
+      "relative_error": 0.20530455173733222,
+      "absolute_error": 7.286594867706299,
+      "weight_norm": 35.49163818359375,
+      "max_error": 0.0179377980530262,
+      "num_params": 1048576,
+      "block_idx": 14,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.14.self_attn.v_proj": {
+      "relative_error": 0.2020995376084856,
+      "absolute_error": 6.280244827270508,
+      "weight_norm": 31.075008392333984,
+      "max_error": 0.015675138682127,
+      "num_params": 1048576,
+      "block_idx": 14,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.14.self_attn.q_proj": {
+      "relative_error": 0.20398504437012752,
+      "absolute_error": 7.40293025970459,
+      "weight_norm": 36.291534423828125,
+      "max_error": 0.0176914781332016,
+      "num_params": 1048576,
+      "block_idx": 14,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.14.self_attn.out_proj": {
+      "relative_error": 0.20713472767352945,
+      "absolute_error": 6.115397930145264,
+      "weight_norm": 29.52376937866211,
+      "max_error": 0.018345415592193604,
+      "num_params": 1048576,
+      "block_idx": 14,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.14.fc1": {
+      "relative_error": 0.21140286123790092,
+      "absolute_error": 12.981640815734863,
+      "weight_norm": 61.40711975097656,
+      "max_error": 0.017857134342193604,
+      "num_params": 4194304,
+      "block_idx": 14,
+      "component": "fc1"
+    },
+    "model.decoder.layers.14.fc2": {
+      "relative_error": 0.22184542077498579,
+      "absolute_error": 10.379670143127441,
+      "weight_norm": 46.78784942626953,
+      "max_error": 0.026585176587104797,
+      "num_params": 4194304,
+      "block_idx": 14,
+      "component": "fc2"
+    },
+    "model.decoder.layers.15.self_attn.k_proj": {
+      "relative_error": 0.20605978139309986,
+      "absolute_error": 7.362585067749023,
+      "weight_norm": 35.7303352355957,
+      "max_error": 0.017857134342193604,
+      "num_params": 1048576,
+      "block_idx": 15,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.15.self_attn.v_proj": {
+      "relative_error": 0.20328206177184072,
+      "absolute_error": 6.131998538970947,
+      "weight_norm": 30.164976119995117,
+      "max_error": 0.0161808580160141,
+      "num_params": 1048576,
+      "block_idx": 15,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.15.self_attn.q_proj": {
+      "relative_error": 0.204169147549034,
+      "absolute_error": 7.479575157165527,
+      "weight_norm": 36.63420867919922,
+      "max_error": 0.017613008618354797,
+      "num_params": 1048576,
+      "block_idx": 15,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.15.self_attn.out_proj": {
+      "relative_error": 0.2093512870134096,
+      "absolute_error": 5.828967571258545,
+      "weight_norm": 27.842998504638672,
+      "max_error": 0.025163918733596802,
+      "num_params": 1048576,
+      "block_idx": 15,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.15.fc1": {
+      "relative_error": 0.21169801504719785,
+      "absolute_error": 13.026578903198242,
+      "weight_norm": 61.53377914428711,
+      "max_error": 0.0177830308675766,
+      "num_params": 4194304,
+      "block_idx": 15,
+      "component": "fc1"
+    },
+    "model.decoder.layers.15.fc2": {
+      "relative_error": 0.22191208337760135,
+      "absolute_error": 10.294426918029785,
+      "weight_norm": 46.38966369628906,
+      "max_error": 0.026763916015625,
+      "num_params": 4194304,
+      "block_idx": 15,
+      "component": "fc2"
+    },
+    "model.decoder.layers.16.self_attn.k_proj": {
+      "relative_error": 0.20435308001192778,
+      "absolute_error": 7.47143030166626,
+      "weight_norm": 36.561378479003906,
+      "max_error": 0.0177154541015625,
+      "num_params": 1048576,
+      "block_idx": 16,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.16.self_attn.v_proj": {
+      "relative_error": 0.2035445455279811,
+      "absolute_error": 6.45935583114624,
+      "weight_norm": 31.734359741210938,
+      "max_error": 0.0170702263712883,
+      "num_params": 1048576,
+      "block_idx": 16,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.16.self_attn.q_proj": {
+      "relative_error": 0.20444289332358448,
+      "absolute_error": 7.643522262573242,
+      "weight_norm": 37.38707733154297,
+      "max_error": 0.0175388902425766,
+      "num_params": 1048576,
+      "block_idx": 16,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.16.self_attn.out_proj": {
+      "relative_error": 0.20778989743253468,
+      "absolute_error": 6.195068836212158,
+      "weight_norm": 29.81410026550293,
+      "max_error": 0.0199410542845726,
+      "num_params": 1048576,
+      "block_idx": 16,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.16.fc1": {
+      "relative_error": 0.2126419034339286,
+      "absolute_error": 13.026334762573242,
+      "weight_norm": 61.259490966796875,
+      "max_error": 0.017848417162895203,
+      "num_params": 4194304,
+      "block_idx": 16,
+      "component": "fc1"
+    },
+    "model.decoder.layers.16.fc2": {
+      "relative_error": 0.2217999253879301,
+      "absolute_error": 10.203716278076172,
+      "weight_norm": 46.004146575927734,
+      "max_error": 0.026681095361709595,
+      "num_params": 4194304,
+      "block_idx": 16,
+      "component": "fc2"
+    },
+    "model.decoder.layers.17.self_attn.k_proj": {
+      "relative_error": 0.20393477886983438,
+      "absolute_error": 7.404621601104736,
+      "weight_norm": 36.308773040771484,
+      "max_error": 0.017804831266403198,
+      "num_params": 1048576,
+      "block_idx": 17,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.17.self_attn.v_proj": {
+      "relative_error": 0.20273983917332478,
+      "absolute_error": 6.383553981781006,
+      "weight_norm": 31.486431121826172,
+      "max_error": 0.0166778564453125,
+      "num_params": 1048576,
+      "block_idx": 17,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.17.self_attn.q_proj": {
+      "relative_error": 0.20477130071457642,
+      "absolute_error": 7.646815776824951,
+      "weight_norm": 37.34320068359375,
+      "max_error": 0.0177764892578125,
+      "num_params": 1048576,
+      "block_idx": 17,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.17.self_attn.out_proj": {
+      "relative_error": 0.20767814291166098,
+      "absolute_error": 6.053401470184326,
+      "weight_norm": 29.147994995117188,
+      "max_error": 0.023315444588661194,
+      "num_params": 1048576,
+      "block_idx": 17,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.17.fc1": {
+      "relative_error": 0.21286946560618844,
+      "absolute_error": 13.031890869140625,
+      "weight_norm": 61.2201042175293,
+      "max_error": 0.0177568718791008,
+      "num_params": 4194304,
+      "block_idx": 17,
+      "component": "fc1"
+    },
+    "model.decoder.layers.17.fc2": {
+      "relative_error": 0.22132621090693605,
+      "absolute_error": 10.041682243347168,
+      "weight_norm": 45.370506286621094,
+      "max_error": 0.0258527472615242,
+      "num_params": 4194304,
+      "block_idx": 17,
+      "component": "fc2"
+    },
+    "model.decoder.layers.18.self_attn.k_proj": {
+      "relative_error": 0.2037648175779318,
+      "absolute_error": 7.4339599609375,
+      "weight_norm": 36.48303985595703,
+      "max_error": 0.017717629671096802,
+      "num_params": 1048576,
+      "block_idx": 18,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.18.self_attn.v_proj": {
+      "relative_error": 0.20198792970281407,
+      "absolute_error": 6.4141411781311035,
+      "weight_norm": 31.75507164001465,
+      "max_error": 0.0159759521484375,
+      "num_params": 1048576,
+      "block_idx": 18,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.18.self_attn.q_proj": {
+      "relative_error": 0.20560333670802303,
+      "absolute_error": 7.76019811630249,
+      "weight_norm": 37.7435417175293,
+      "max_error": 0.017857134342193604,
+      "num_params": 1048576,
+      "block_idx": 18,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.18.self_attn.out_proj": {
+      "relative_error": 0.2058111498222938,
+      "absolute_error": 5.956798553466797,
+      "weight_norm": 28.943031311035156,
+      "max_error": 0.0204903706908226,
+      "num_params": 1048576,
+      "block_idx": 18,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.18.fc1": {
+      "relative_error": 0.21348039986271874,
+      "absolute_error": 12.97701358795166,
+      "weight_norm": 60.787845611572266,
+      "max_error": 0.01788330078125,
+      "num_params": 4194304,
+      "block_idx": 18,
+      "component": "fc1"
+    },
+    "model.decoder.layers.18.fc2": {
+      "relative_error": 0.2224832951694011,
+      "absolute_error": 9.9631929397583,
+      "weight_norm": 44.78175735473633,
+      "max_error": 0.022373750805854797,
+      "num_params": 4194304,
+      "block_idx": 18,
+      "component": "fc2"
+    },
+    "model.decoder.layers.19.self_attn.k_proj": {
+      "relative_error": 0.20467265837205087,
+      "absolute_error": 7.571865558624268,
+      "weight_norm": 36.99500274658203,
+      "max_error": 0.017892025411128998,
+      "num_params": 1048576,
+      "block_idx": 19,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.19.self_attn.v_proj": {
+      "relative_error": 0.20535112202110217,
+      "absolute_error": 6.048228740692139,
+      "weight_norm": 29.453107833862305,
+      "max_error": 0.0160239115357399,
+      "num_params": 1048576,
+      "block_idx": 19,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.19.self_attn.q_proj": {
+      "relative_error": 0.20614907856885967,
+      "absolute_error": 7.856400489807129,
+      "weight_norm": 38.110286712646484,
+      "max_error": 0.0178636834025383,
+      "num_params": 1048576,
+      "block_idx": 19,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.19.self_attn.out_proj": {
+      "relative_error": 0.21120750421983453,
+      "absolute_error": 5.492099285125732,
+      "weight_norm": 26.003334045410156,
+      "max_error": 0.0200369730591774,
+      "num_params": 1048576,
+      "block_idx": 19,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.19.fc1": {
+      "relative_error": 0.21330306468124563,
+      "absolute_error": 12.856390953063965,
+      "weight_norm": 60.272884368896484,
+      "max_error": 0.017913818359375,
+      "num_params": 4194304,
+      "block_idx": 19,
+      "component": "fc1"
+    },
+    "model.decoder.layers.19.fc2": {
+      "relative_error": 0.22327582336217452,
+      "absolute_error": 9.977973937988281,
+      "weight_norm": 44.689002990722656,
+      "max_error": 0.0215628482401371,
+      "num_params": 4194304,
+      "block_idx": 19,
+      "component": "fc2"
+    },
+    "model.decoder.layers.20.self_attn.k_proj": {
+      "relative_error": 0.22194394077972054,
+      "absolute_error": 7.654516696929932,
+      "weight_norm": 34.4885139465332,
+      "max_error": 0.0186418816447258,
+      "num_params": 1048576,
+      "block_idx": 20,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.20.self_attn.v_proj": {
+      "relative_error": 0.20590152555253408,
+      "absolute_error": 5.817370414733887,
+      "weight_norm": 28.2531681060791,
+      "max_error": 0.0160980224609375,
+      "num_params": 1048576,
+      "block_idx": 20,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.20.self_attn.q_proj": {
+      "relative_error": 0.2107489876480326,
+      "absolute_error": 7.891711235046387,
+      "weight_norm": 37.446022033691406,
+      "max_error": 0.018014080822467804,
+      "num_params": 1048576,
+      "block_idx": 20,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.20.self_attn.out_proj": {
+      "relative_error": 0.21417303923378436,
+      "absolute_error": 5.310959339141846,
+      "weight_norm": 24.797515869140625,
+      "max_error": 0.0188511423766613,
+      "num_params": 1048576,
+      "block_idx": 20,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.20.fc1": {
+      "relative_error": 0.2129243723484376,
+      "absolute_error": 12.8608980178833,
+      "weight_norm": 60.401248931884766,
+      "max_error": 0.017857134342193604,
+      "num_params": 4194304,
+      "block_idx": 20,
+      "component": "fc1"
+    },
+    "model.decoder.layers.20.fc2": {
+      "relative_error": 0.22576861560260594,
+      "absolute_error": 10.410683631896973,
+      "weight_norm": 46.1121826171875,
+      "max_error": 0.0257829912006855,
+      "num_params": 4194304,
+      "block_idx": 20,
+      "component": "fc2"
+    },
+    "model.decoder.layers.21.self_attn.k_proj": {
+      "relative_error": 0.2265599554849678,
+      "absolute_error": 7.727154731750488,
+      "weight_norm": 34.1064453125,
+      "max_error": 0.019622802734375,
+      "num_params": 1048576,
+      "block_idx": 21,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.21.self_attn.v_proj": {
+      "relative_error": 0.20559354702667415,
+      "absolute_error": 5.7761101722717285,
+      "weight_norm": 28.094802856445312,
+      "max_error": 0.015838623046875,
+      "num_params": 1048576,
+      "block_idx": 21,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.21.self_attn.q_proj": {
+      "relative_error": 0.20862886643889564,
+      "absolute_error": 8.088388442993164,
+      "weight_norm": 38.76926803588867,
+      "max_error": 0.018253877758979797,
+      "num_params": 1048576,
+      "block_idx": 21,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.21.self_attn.out_proj": {
+      "relative_error": 0.20900633597338875,
+      "absolute_error": 4.99507474899292,
+      "weight_norm": 23.899154663085938,
+      "max_error": 0.018275678157806396,
+      "num_params": 1048576,
+      "block_idx": 21,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.21.fc1": {
+      "relative_error": 0.2123573650059729,
+      "absolute_error": 12.898664474487305,
+      "weight_norm": 60.7403678894043,
+      "max_error": 0.0180075541138649,
+      "num_params": 4194304,
+      "block_idx": 21,
+      "component": "fc1"
+    },
+    "model.decoder.layers.21.fc2": {
+      "relative_error": 0.2331858283347722,
+      "absolute_error": 11.03828239440918,
+      "weight_norm": 47.336849212646484,
+      "max_error": 0.0267442986369133,
+      "num_params": 4194304,
+      "block_idx": 21,
+      "component": "fc2"
+    },
+    "model.decoder.layers.22.self_attn.k_proj": {
+      "relative_error": 0.24223835543640182,
+      "absolute_error": 8.648990631103516,
+      "weight_norm": 35.704463958740234,
+      "max_error": 0.019622802734375,
+      "num_params": 1048576,
+      "block_idx": 22,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.22.self_attn.v_proj": {
+      "relative_error": 0.2070113554878731,
+      "absolute_error": 5.950170040130615,
+      "weight_norm": 28.743206024169922,
+      "max_error": 0.016876220703125,
+      "num_params": 1048576,
+      "block_idx": 22,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.22.self_attn.q_proj": {
+      "relative_error": 0.2064367018097035,
+      "absolute_error": 8.895174026489258,
+      "weight_norm": 43.089111328125,
+      "max_error": 0.0183781236410141,
+      "num_params": 1048576,
+      "block_idx": 22,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.22.self_attn.out_proj": {
+      "relative_error": 0.21728374846588358,
+      "absolute_error": 5.736556529998779,
+      "weight_norm": 26.401222229003906,
+      "max_error": 0.0183802992105484,
+      "num_params": 1048576,
+      "block_idx": 22,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.22.fc1": {
+      "relative_error": 0.2143352096754468,
+      "absolute_error": 12.368156433105469,
+      "weight_norm": 57.704734802246094,
+      "max_error": 0.017913818359375,
+      "num_params": 4194304,
+      "block_idx": 22,
+      "component": "fc1"
+    },
+    "model.decoder.layers.22.fc2": {
+      "relative_error": 0.2338857840742891,
+      "absolute_error": 10.23261547088623,
+      "weight_norm": 43.75048065185547,
+      "max_error": 0.018171042203903198,
+      "num_params": 4194304,
+      "block_idx": 22,
+      "component": "fc2"
+    },
+    "model.decoder.layers.23.self_attn.k_proj": {
+      "relative_error": 0.22115615674810324,
+      "absolute_error": 7.8535871505737305,
+      "weight_norm": 35.51150131225586,
+      "max_error": 0.0180882066488266,
+      "num_params": 1048576,
+      "block_idx": 23,
+      "component": "k_proj"
+    },
+    "model.decoder.layers.23.self_attn.v_proj": {
+      "relative_error": 0.20636073292198787,
+      "absolute_error": 6.872966289520264,
+      "weight_norm": 33.30559158325195,
+      "max_error": 0.0177350752055645,
+      "num_params": 1048576,
+      "block_idx": 23,
+      "component": "v_proj"
+    },
+    "model.decoder.layers.23.self_attn.q_proj": {
+      "relative_error": 0.21135136177472338,
+      "absolute_error": 7.9962544441223145,
+      "weight_norm": 37.83393859863281,
+      "max_error": 0.018330167979002,
+      "num_params": 1048576,
+      "block_idx": 23,
+      "component": "q_proj"
+    },
+    "model.decoder.layers.23.self_attn.out_proj": {
+      "relative_error": 0.2130140506279421,
+      "absolute_error": 7.285980224609375,
+      "weight_norm": 34.2042236328125,
+      "max_error": 0.03571426868438721,
+      "num_params": 1048576,
+      "block_idx": 23,
+      "component": "out_proj"
+    },
+    "model.decoder.layers.23.fc1": {
+      "relative_error": 0.21297600472653208,
+      "absolute_error": 11.64169979095459,
+      "weight_norm": 54.662025451660156,
+      "max_error": 0.0255650095641613,
+      "num_params": 4194304,
+      "block_idx": 23,
+      "component": "fc1"
+    },
+    "model.decoder.layers.23.fc2": {
+      "relative_error": 0.2407592988924125,
+      "absolute_error": 9.406570434570312,
+      "weight_norm": 39.0704345703125,
+      "max_error": 0.026759564876556396,
+      "num_params": 4194304,
+      "block_idx": 23,
+      "component": "fc2"
+    },
+    "lm_head": {
+      "relative_error": 0.20143614873987412,
+      "absolute_error": 52.33818054199219,
+      "weight_norm": 259.8251647949219,
+      "max_error": 0.0307094007730484,
+      "num_params": 25739264,
+      "block_idx": null,
+      "component": "lm_head"
+    }
+  }
+}
